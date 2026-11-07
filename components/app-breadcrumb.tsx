@@ -1,0 +1,55 @@
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+
+import { cn } from "@/lib/utils";
+
+type BreadcrumbItem = {
+  label: string;
+  href?: string;
+};
+
+type AppBreadcrumbProps = {
+  items: BreadcrumbItem[];
+  className?: string;
+};
+
+export function AppBreadcrumb({ items, className }: AppBreadcrumbProps) {
+  return (
+    <nav
+      aria-label="Breadcrumb"
+      className={cn("text-sm text-muted-foreground", className)}
+    >
+      <ol className="flex flex-wrap items-center gap-1.5">
+        {items.map((item, index) => {
+          const isCurrent = index === items.length - 1;
+
+          return (
+            <li
+              key={`${item.label}-${index}`}
+              className="flex items-center gap-1.5"
+            >
+              {index > 0 ? (
+                <ChevronRight aria-hidden="true" className="size-3.5 shrink-0" />
+              ) : null}
+              {item.href && !isCurrent ? (
+                <Link
+                  href={item.href}
+                  className="font-medium text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/30"
+                >
+                  {item.label}
+                </Link>
+              ) : (
+                <span
+                  aria-current={isCurrent ? "page" : undefined}
+                  className="font-medium text-foreground/70"
+                >
+                  {item.label}
+                </span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+  );
+}

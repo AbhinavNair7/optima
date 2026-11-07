@@ -1,0 +1,83 @@
+---
+description: UI and component conventions — applies when editing React components
+globs: **/*.tsx
+alwaysApply: false
+---
+
+# UI Conventions
+
+## Component architecture
+- Server components by default. Add `"use client"` only when hooks, interactivity, or browser APIs are needed.
+- shadcn/ui for all base UI — Button, Input, Select, Card, Badge, Checkbox, Popover, Calendar, Dropdown, Dialog, Sonner. Never roll custom equivalents.
+- One named export per file. Filename kebab-case, component PascalCase.
+- Types in `/lib/types.ts` or co-located with the component.
+
+## Data fetching
+- Async server components for initial data. Never `useEffect` for first load.
+- All mutations go through server actions in `/lib/actions/`.
+
+## Copy style
+- Direct and punchy. Short sentences.
+- No em dashes, no semicolons in body copy.
+- No "we", "let's", or AI-sounding phrases.
+- Action verbs in buttons: "Add test", "See results", "Save".
+- Never say "you have X" or "you may have X" — no diagnostic language.
+- Exception: `/clinics` uses a slightly more formal B2B-professional register. Do not bring that voice back into the consumer surface.
+
+## Visual
+- Tailwind only. No CSS modules, no separate stylesheets.
+- No `tailwind.config.ts` — Tailwind v4 uses `postcss.config.mjs` + `app/globals.css`.
+- Reference CSS variables, not hex literals: `var(--cluster-longevity)`, `var(--status-optimal-text)`, `var(--surface-elevated)`, etc.
+- Card shadows: `shadow-[var(--card-shadow)]` (and `--card-shadow-hover`).
+
+### Current palette (source of truth: `app/globals.css`)
+
+Foundations.
+- Background `#FAF9F6`, Foreground `#1A1D1F`
+- Card `#FFFFFF`, Surface elevated `#FFFFFF`, Surface sunken `#F1EFE9`
+- Primary `#1A3A52`, Accent `#C9A961`
+- Border `#E8E8E3`, Muted `#F5F5F0`, Muted foreground `#5B6470`
+
+Status colours.
+- Optimal `#16A34A` / bg `#DCFCE7` / text `#15803D`
+- Suboptimal `#D97706` / bg `#FEF3C7` / text `#B45309`
+- Over `#DC2626` / bg `#FEE2E2` / text `#B91C1C`
+
+Cluster accents.
+- Live Longer (longevity) `#7C3AED` / bg `#F3EEFF` / text `#5B21B6`
+- Move Freely (physical) `#0F9F8E` / bg `#ECFDF5` / text `#047857`
+- Think Sharper (mind) `#E76F51` / bg `#FFF7ED` / text `#C2410C`
+- Look Better (aesthetics) `#D946A8` / bg `#FDF2F8` / text `#A21CAF`
+
+Evidence tier chips.
+- Tier 1 bg `#F3EEFF` / text `#5B21B6`
+- Tier 2 bg `#FAF3E3` / text `#7A5D17`
+- Tier 3 bg `#F1EFE9` / text `#5B6470`
+
+Cluster pill class names are exposed via `CLUSTER_CONFIG[cluster].pillClassName` in `lib/clusters.ts` — prefer that over reassembling the Tailwind class.
+
+## Icons
+`lucide-react` only. No inline SVG sprites. Match size to nearby text with `size-4` / `size-5` etc.
+
+## Toasts
+`sonner` only. Import `toast` from `sonner`. The `<Toaster />` is mounted globally — do not mount it again per page.
+
+## Cluster naming
+- UI copy uses display names: "Live Longer", "Move Freely", "Think Sharper", "Look Better".
+- Code, types, and DB use internal IDs: `longevity`, `physical`, `mind`, `aesthetics`.
+- Never mix them. `lib/clusters.ts` maps IDs to display names, outcome/scope copy, and pill colours.
+
+## Disclaimers
+Two only — verbatim from `/lib/disclaimers.ts`.
+- Footer disclaimer line: on every site page (header/footer pair).
+- Cluster banner: on every cluster drill-down page.
+
+## PostHog
+- Provider in `components/analytics/posthog-provider.tsx`. Do not re-initialise.
+- Mask sensitive containers with `data-ph-mask`. Inputs are masked by default via `maskAllInputs: true`.
+- Custom events: `posthog.capture('event_name', { ... })` from a client component.
+
+## Tally embeds
+- Use `components/clinics/inquiry-form-embed.tsx` as the pattern for any new embedded Tally form.
+- Each new Tally form needs its own env var (see `NEXT_PUBLIC_TALLY_FORM_URL` for feedback, `NEXT_PUBLIC_TALLY_CLINIC_FORM_ID` for clinic inquiries).
+- Tally script source `https://tally.so/widgets/embed.js` is allowed by CSP — new third-party origins require a CSP update in `next.config.ts`.

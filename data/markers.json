@@ -1,0 +1,2229 @@
+{
+  "markers": [
+    {
+      "id": "apob",
+      "name": "ApoB",
+      "fullName": "Apolipoprotein B",
+      "category": "Lipids",
+      "units": {
+        "default": "g/L",
+        "alternates": [
+          "mg/dL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 0.8,
+            "aspirational": 0.65
+          },
+          "rationale": "Atherosclerosis develops when ApoB-containing particles cross the artery wall and are retained. The number of those particles, not the cholesterol they carry, drives that process. ApoB is tracked here because lifelong particle exposure is one of the most modifiable inputs into cardiovascular disease, the largest single cause of death in this age group.",
+          "subCategory": "Cardiovascular",
+          "studySummary": "Evidence is Strong and includes causal-grade data. Mendelian randomization shows that genetically lower ApoB-bearing particle concentrations predict lower coronary disease risk in a dose-dependent and duration-dependent way, and randomised trials of particle-lowering therapies reduce hard cardiovascular events. Discordance analyses indicate ApoB tracks risk more reliably than LDL-C or non-HDL-C when the two disagree. Effect is cumulative over decades, so a single value is best read as a snapshot of ongoing exposure rather than a verdict.",
+          "citation": {
+            "title": "Effects of apolipoprotein B on lifespan and risks of major diseases including type 2 diabetes: a mendelian randomisation analysis using outcomes in first-degree relatives",
+            "url": "https://doi.org/10.1016/S2666-7568(21)00086-6"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 0.8,
+            "aspirational": 0.65
+          },
+          "rationale": "A meaningful share of long-term cognitive decline is vascular in origin, driven by small-vessel disease and silent infarcts rather than Alzheimer pathology alone. ApoB is tracked in this cluster as the vascular contribution to brain ageing. Protecting cerebral small vessels over decades is the mechanism by which lipid particle burden links to later cognition.",
+          "subCategory": "Long-Term Brain / Dementia",
+          "studySummary": "Evidence here is Moderate and partly indirect. The strongest data link ApoB-driven atherosclerosis to stroke and to vascular cognitive impairment through cohort studies and the well-established causal chain for cerebrovascular disease. Direct trial evidence that lowering particle burden prevents dementia specifically is limited, because most lipid trials measured cardiac endpoints. Midlife vascular risk factors are consistently associated with later cognitive decline in prospective cohorts. ApoB is best framed as a long-horizon brain-protection input, not a near-term cognition marker.",
+          "citation": {
+            "title": "Effects of apolipoprotein B on lifespan and risks of major diseases including type 2 diabetes: a mendelian randomisation analysis using outcomes in first-degree relatives",
+            "url": "https://doi.org/10.1016/S2666-7568(21)00086-6"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "max": 0.8,
+            "aspirational": 0.65
+          },
+          "rationale": "ApoB sits in the appearance cluster mainly as a supporting metabolic-skin signal. Markedly elevated particle burden can deposit visibly, for example as xanthelasma around the eyelids, and it travels with the wider metabolic pattern that affects skin. It is a contextual marker here, not a primary skin substrate.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence for an appearance-specific role is Weak and largely observational. Lipid deposition in skin and tendons is a recognised clinical sign of high lipoprotein burden, but it occurs mostly at extreme values and is not a sensitive cosmetic readout. There is no trial evidence that optimising ApoB improves skin appearance in people with normal lipids. The marker earns its place in this cluster as a metabolic context flag rather than a driver of how skin looks.",
+          "citation": {
+            "title": "Effects of apolipoprotein B on lifespan and risks of major diseases including type 2 diabetes: a mendelian randomisation analysis using outcomes in first-degree relatives",
+            "url": "https://doi.org/10.1016/S2666-7568(21)00086-6"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "ApoB measures the number of atherogenic lipoprotein particles in the blood, since each LDL, VLDL, IDL and Lp(a) particle carries one ApoB molecule. It reflects the total particle burden that can enter and build up in artery walls, which a standard cholesterol concentration does not capture directly.",
+      "plausibilityMax": 8,
+      "referenceRange": {
+        "min": 0.49,
+        "max": 1.73,
+        "unit": "g/L"
+      }
+    },
+    {
+      "id": "lpa",
+      "name": "Lp(a)",
+      "fullName": "Lipoprotein(a)",
+      "category": "Lipids",
+      "units": {
+        "default": "nmol/L",
+        "alternates": [
+          "mg/dL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 75,
+            "note": "Once in lifetime."
+          },
+          "rationale": "Lp(a) is an inherited, lifelong contributor to atherosclerosis and to calcific aortic valve disease. It is tracked once in the longevity cluster because it identifies a fixed baseline risk that other lipid markers miss entirely. Knowing it changes how aggressively the rest of the modifiable risk picture is approached.",
+          "subCategory": "Cardiovascular",
+          "studySummary": "Evidence that high Lp(a) raises cardiovascular risk is Strong. Large genetic and Mendelian randomization studies show that people who inherit higher Lp(a) have proportionally higher rates of myocardial infarction and aortic stenosis, which supports a causal role. The open question is treatment. Several Lp(a)-lowering drugs are in phase 3 cardiovascular outcome trials, and as of early 2026 no completed trial has yet confirmed that lowering Lp(a) reduces events. So the risk signal is causal-grade, but the proof that the number is directly actionable is still pending.",
+          "citation": {
+            "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+            "url": "https://doi.org/10.1093/eurheartj/ehac361"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 75,
+            "note": "Once in lifetime."
+          },
+          "rationale": "Lp(a) is included in the brain cluster because elevated levels are associated with ischaemic stroke, and stroke and silent cerebrovascular disease are major drivers of vascular cognitive decline. It functions as an inherited cerebrovascular risk flag that informs long-term brain protection.",
+          "subCategory": "Long-Term Brain / Dementia",
+          "studySummary": "Evidence linking Lp(a) to cerebrovascular outcomes is Moderate. Prospective cohorts and genetic studies associate higher Lp(a) with ischaemic stroke, particularly large-artery and earlier-onset stroke, though the effect size is smaller and less consistent than for coronary disease. Direct evidence connecting Lp(a) to dementia or cognitive test scores is sparse and mostly indirect through stroke risk. It belongs here as a long-horizon vascular-brain marker, with the caveat that the cognition-specific evidence is thinner than the coronary evidence.",
+          "citation": {
+            "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+            "url": "https://doi.org/10.1093/eurheartj/ehac361"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "mind"
+      ],
+      "description": "Lp(a) is an LDL-like particle with an extra protein, apolipoprotein(a), attached. Blood levels are about 80 to 90 percent genetically determined, stay broadly stable through adult life and are largely unaffected by diet, exercise or statins, which is why a single lifetime measurement is usually informative.",
+      "plausibilityMax": 750
+    },
+    {
+      "id": "hba1c",
+      "name": "HbA1c",
+      "fullName": "Glycated haemoglobin",
+      "category": "Metabolic",
+      "units": {
+        "default": "mmol/mol",
+        "alternates": [
+          "%"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 31,
+            "max": 36
+          },
+          "rationale": "Average glucose exposure tracks closely with the development of vascular disease, kidney disease and several cancers. HbA1c is tracked in the longevity cluster because it captures cumulative metabolic strain even in the range below a diabetes diagnosis, where risk is already rising gradually rather than switching on at a threshold.",
+          "subCategory": "Metabolic",
+          "studySummary": "Evidence is Strong. Large prospective cohorts show a continuous, graded association between higher HbA1c and cardiovascular events and all-cause mortality that begins well within the non-diabetic range. Randomised trials in diabetes confirm that glucose lowering reduces microvascular complications, and Mendelian randomization supports a causal contribution of glycaemia to vascular disease. The main limitation is that HbA1c can be skewed by anaemia, haemoglobin variants and altered red-cell turnover, so an unexpected value warrants checking those factors.",
+          "citation": {
+            "title": "Glycated Hemoglobin and All-Cause and Cause-Specific Mortality Among Adults With and Without Diabetes",
+            "url": "https://doi.org/10.1210/jc.2018-02536"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 31,
+            "max": 36
+          },
+          "rationale": "Glycaemic control and body composition move together. Rising HbA1c usually reflects insulin resistance and a metabolic state that favours fat storage over lean mass and dampens training adaptation and day-to-day energy. The marker is tracked here as a readout of the metabolic environment that physical performance is built on.",
+          "subCategory": "Body Composition",
+          "studySummary": "Evidence is Moderate for this specific framing. The link between higher glycaemia, insulin resistance and adverse body composition is well supported by observational data and by interventional studies where exercise and weight loss lower HbA1c. What is less clean is direction of causation, since body composition and glycaemia influence each other. HbA1c is a reliable metabolic-context marker for this cluster, but it is a lagging indicator and shifts slowly over months rather than weeks.",
+          "citation": {
+            "title": "Glycated Hemoglobin and All-Cause and Cause-Specific Mortality Among Adults With and Without Diabetes",
+            "url": "https://doi.org/10.1210/jc.2018-02536"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 31,
+            "max": 36
+          },
+          "rationale": "Higher long-term glucose exposure is linked to faster cognitive decline and higher dementia risk, through both vascular injury and direct effects of hyperglycaemia on brain tissue. HbA1c sits in the brain cluster as one of the more modifiable long-term dementia-risk inputs.",
+          "subCategory": "Long-Term Brain / Dementia",
+          "studySummary": "Evidence is Moderate and mostly observational. Prospective cohorts show that higher glucose levels, including in people without diabetes, associate with greater dementia risk, and diabetes itself is an established dementia risk factor. Trials testing whether intensive glucose lowering prevents cognitive decline have been largely neutral, which means the association is consistent but the causal lever is not yet proven for cognition. HbA1c is best read here as a long-horizon brain-risk marker, not a short-term cognitive performance gauge.",
+          "citation": {
+            "title": "Glycated Hemoglobin and All-Cause and Cause-Specific Mortality Among Adults With and Without Diabetes",
+            "url": "https://doi.org/10.1210/jc.2018-02536"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 31,
+            "max": 36
+          },
+          "rationale": "Glucose reacts with skin collagen and elastin to form advanced glycation end products, which stiffen these proteins and are associated with loss of skin elasticity over time. HbA1c is tracked in the appearance cluster as a marker of the glycation load on skin structure and of the metabolic state that affects body composition.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence is Moderate, stronger for mechanism than for cosmetic outcomes. Glycation of dermal collagen is well demonstrated in laboratory and tissue studies, and higher glycaemic measures correlate with skin ageing markers in observational research. There are no randomised trials showing that lowering HbA1c visibly improves skin appearance in people with normal glucose. The marker is a credible structural-skin context signal, with the honest caveat that the visible effect is gradual and confounded by sun exposure, smoking and age.",
+          "citation": {
+            "title": "Glycated Hemoglobin and All-Cause and Cause-Specific Mortality Among Adults With and Without Diabetes",
+            "url": "https://doi.org/10.1210/jc.2018-02536"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "HbA1c reflects the proportion of haemoglobin that has glucose bound to it, which accumulates in proportion to average blood glucose over the roughly two to three month lifespan of a red blood cell. It is a stable, meal-independent measure of recent glycaemic exposure.",
+      "plausibilityMax": 200,
+      "referenceRange": {
+        "min": null,
+        "max": 42,
+        "unit": "mmol/mol"
+      }
+    },
+    {
+      "id": "fasting-insulin",
+      "name": "Fasting insulin",
+      "fullName": "Fasting insulin",
+      "category": "Metabolic",
+      "units": {
+        "default": "uIU/mL",
+        "alternates": [
+          "mIU/L"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "max": 7,
+            "aspirational": 5
+          },
+          "rationale": "Insulin resistance develops years before glucose markers rise. Fasting insulin is tracked in the longevity cluster as an early-warning metabolic signal, picking up the compensated phase where the pancreas is working harder but glucose still looks normal.",
+          "subCategory": "Metabolic",
+          "studySummary": "Evidence is Moderate. Observational studies link higher fasting insulin and modelled insulin resistance to later type 2 diabetes, cardiovascular disease and mortality. Its value is timing, since it tends to shift earlier than glucose-based markers. The limitations are real. Insulin assays are not fully standardised between laboratories, and a single fasting value is variable, so trend matters more than one reading. It is positioned as a supporting Tier 2 marker rather than a definitive one for this reason.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "max": 7,
+            "aspirational": 5
+          },
+          "rationale": "Insulin sensitivity strongly shapes how the body partitions fuel between muscle and fat and how readily it accesses stored energy during exercise. Fasting insulin is tracked here as a core readout of the metabolic state that supports lean mass, recovery and stable energy.",
+          "subCategory": "Body Composition",
+          "studySummary": "Evidence is Moderate. Lower fasting insulin and better insulin sensitivity associate consistently with higher lean mass and lower fat mass in observational data, and exercise training reliably lowers fasting insulin in intervention studies. The relationship runs in both directions, since training improves insulin sensitivity and good insulin sensitivity supports training. Assay variability and the influence of recent meals and acute exercise mean a single number should be interpreted alongside the trend and the wider metabolic panel.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 7,
+            "aspirational": 5
+          },
+          "rationale": "The brain depends on insulin signalling for glucose handling and neuronal function, and impaired central insulin action is one proposed mechanism behind metabolic forms of cognitive decline. Fasting insulin is tracked here as a peripheral window onto that metabolic-cognitive axis.",
+          "subCategory": "Long-Term Brain / Dementia",
+          "studySummary": "Evidence is Weak to Moderate. Observational studies associate hyperinsulinaemia and insulin resistance with worse cognitive performance and higher dementia risk, and brain insulin resistance is an active mechanistic hypothesis. But fasting blood insulin is an indirect proxy for what is happening in the brain, and intervention trials targeting insulin sensitivity for cognitive endpoints have not produced consistent results. It belongs in the cluster as a metabolic-risk context marker, with cognition itself better tracked by functional measures.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "max": 7,
+            "aspirational": 5
+          },
+          "rationale": "Higher insulin promotes central fat storage and amplifies androgen-driven skin processes such as sebum production. Fasting insulin is tracked in the appearance cluster because the insulin state sits upstream of both visible body composition and inflammatory or hormonal skin patterns.",
+          "subCategory": "Body Composition (Aesthetic)",
+          "studySummary": "Evidence is Moderate. Observational data connect hyperinsulinaemia to central adiposity, and insulin resistance is mechanistically and clinically tied to androgen-related skin conditions such as acne, partly through effects on androgen availability and IGF-1 signalling. Most of the strongest evidence comes from insulin-resistant populations rather than from optimisation in metabolically healthy people. The marker is a useful upstream context signal for this cluster, with assay variability and the need for trend data as the main caveats.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Fasting insulin measures how much insulin the pancreas is releasing after an overnight fast to keep glucose stable. A higher fasting level usually means the body needs more insulin to do the same job, which is an early sign of insulin resistance, often before fasting glucose or HbA1c move.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 1.6,
+        "max": 10.9,
+        "unit": "uIU/mL"
+      }
+    },
+    {
+      "id": "homa-ir",
+      "name": "HOMA-IR",
+      "fullName": "Homeostatic Model Assessment of Insulin Resistance",
+      "category": "Metabolic",
+      "units": {
+        "default": "index",
+        "alternates": []
+      },
+      "clusters": {
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "max": 1,
+            "note": "Acceptable below 2.0."
+          },
+          "rationale": "HOMA-IR summarises the insulin-resistance state into one number, which makes it a convenient body-composition signal. Insulin sensitivity influences fuel partitioning, lean mass retention and energy availability during training, so this index is tracked as a compact readout of the metabolic base for movement.",
+          "subCategory": "Body Composition",
+          "studySummary": "Evidence is Moderate. HOMA-IR is a validated surrogate for insulin resistance that correlates well with clamp-based measures at the group level, and lower values associate with healthier body composition in observational studies. Exercise interventions reliably reduce HOMA-IR. The index inherits the variability of its insulin input and is less reliable in individuals than across groups, so it is best used to follow a personal trend rather than to compare against a fixed cut-off precisely.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 1,
+            "note": "Acceptable below 2.0."
+          },
+          "rationale": "HOMA-IR is tracked in the brain cluster as a single-number proxy for the metabolic-cognitive link. Insulin resistance is one of the mechanisms proposed to connect metabolic health to long-term cognitive decline, and this index condenses that state into one figure.",
+          "subCategory": "Long-Term Brain / Dementia",
+          "studySummary": "Evidence is Weak to Moderate. Observational studies link higher HOMA-IR to poorer cognitive performance and greater dementia risk, consistent with the broader insulin-resistance and brain-health literature. As with fasting insulin, this is a peripheral proxy for central processes, and intervention trials have not clearly shown that lowering HOMA-IR protects cognition. It is a reasonable metabolic-risk context marker for the cluster, and validated cognitive testing remains the stronger substrate.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "max": 1,
+            "note": "Acceptable below 2.0."
+          },
+          "rationale": "A higher HOMA-IR reflects the insulin-resistant state that favours central fat and feeds androgen-driven skin processes. The index is tracked in the appearance cluster as an efficient summary of the upstream metabolic environment behind visible body composition and acne-type skin patterns.",
+          "subCategory": "Body Composition (Aesthetic)",
+          "studySummary": "Evidence is Moderate. HOMA-IR is consistently elevated in populations with central adiposity and with insulin-resistance-linked skin conditions such as acne and acanthosis nigricans, and it is widely used clinically as an insulin-resistance surrogate. The evidence is strongest in already insulin-resistant groups rather than for fine optimisation in healthy individuals. Treat it as a context marker for the cluster, interpreted on trend given the variability it inherits from fasting insulin.",
+          "citation": {
+            "title": "Fasting insulin, insulin resistance, and risk of cardiovascular or all-cause mortality in non-diabetic adults: a meta-analysis",
+            "url": "https://doi.org/10.1042/BSR20170947"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "HOMA-IR is a calculation that combines fasting glucose and fasting insulin into a single estimate of insulin resistance. It approximates how well insulin is working without the need for a formal clamp study, and is most useful for tracking change over time rather than as a precise diagnostic figure.",
+      "plausibilityMax": 50
+    },
+    {
+      "id": "hs-crp",
+      "name": "hs-CRP",
+      "fullName": "High-sensitivity C-reactive protein",
+      "category": "Inflammation",
+      "units": {
+        "default": "mg/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 1
+          },
+          "rationale": "Low-grade chronic inflammation is woven through the biology of atherosclerosis, metabolic disease and ageing. hs-CRP is tracked in the longevity cluster as the most accessible blood readout of that inflammatory tone, and it adds risk information beyond lipids and glucose.",
+          "subCategory": "Chronic Inflammation",
+          "studySummary": "Evidence is Moderate, with an important distinction. As a risk marker, hs-CRP is strongly and consistently associated with cardiovascular events in large cohorts, and a major trial used it to select patients who benefited from statin therapy. However, Mendelian randomization indicates that CRP itself is not a causal driver of heart disease. It is a barometer of underlying inflammation rather than a lever. A separate trial of anti-inflammatory therapy did reduce events, which supports inflammation as causal even though CRP is the readout, not the cause. hs-CRP is also non-specific, so recent infection, injury and obesity all raise it.",
+          "citation": {
+            "title": "C-reactive protein and cardiovascular risk in the general population",
+            "url": "https://academic.oup.com/eurheartj/article/47/15/1799/8377304"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "max": 1
+          },
+          "rationale": "Training adaptation depends on a controlled inflammatory response that resolves between sessions. Persistently elevated hs-CRP suggests background inflammation that can blunt recovery and adaptation. The marker is tracked here as a recovery-environment signal rather than a measure of any single workout.",
+          "subCategory": "Recovery",
+          "studySummary": "Evidence is Weak to Moderate for this specific use. Acute exercise raises CRP transiently, and regular training is associated with lower resting CRP in observational and interventional studies, which supports it as a marker of recovery capacity and overall inflammatory load. There is little direct trial evidence that targeting CRP improves training outcomes. Because CRP responds to any recent infection, injury or hard session, a single value can mislead, and the trend across rested measurements is what carries the signal.",
+          "citation": {
+            "title": "C-reactive protein and cardiovascular risk in the general population",
+            "url": "https://academic.oup.com/eurheartj/article/47/15/1799/8377304"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 1
+          },
+          "rationale": "Peripheral inflammation can influence the brain through shared signalling pathways and is associated with low mood and with long-term cognitive decline. hs-CRP is tracked in the brain cluster as a peripheral marker of the inflammatory state that neuroinflammation research links to mood and cognition.",
+          "subCategory": "Neuroinflammation / Metabolic-Cognitive",
+          "studySummary": "Evidence is Weak to Moderate. Prospective cohorts associate higher hs-CRP with greater risk of depression and of cognitive decline, and inflammation is a credible mechanistic contributor. But blood CRP is a distant proxy for what happens inside the brain, the associations are modest, and confounding by obesity, metabolic disease and lifestyle is substantial. Anti-inflammatory trials for mood have given mixed results. hs-CRP belongs here as a context marker, with mood scales and cognitive testing as the stronger substrates.",
+          "citation": {
+            "title": "C-reactive protein and cardiovascular risk in the general population",
+            "url": "https://academic.oup.com/eurheartj/article/47/15/1799/8377304"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "max": 1
+          },
+          "rationale": "Several visible skin conditions, including acne, rosacea and psoriasis, have an inflammatory basis, and systemic inflammation can travel with them. hs-CRP is tracked in the appearance cluster as a supporting marker of overall inflammatory tone rather than a skin-specific test.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence is Weak for an appearance-specific role. Inflammatory dermatoses such as psoriasis are associated with higher systemic inflammatory markers in observational studies, which reflects shared inflammatory biology. hs-CRP is not diagnostic for any skin condition and does not track day-to-day skin status. It is a contextual Tier 2 signal here, useful as a general inflammation readout rather than as a measure of how skin looks.",
+          "citation": {
+            "title": "C-reactive protein and cardiovascular risk in the general population",
+            "url": "https://academic.oup.com/eurheartj/article/47/15/1799/8377304"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "hs-CRP is a high-sensitivity measure of C-reactive protein, a liver-produced protein that rises with inflammation. The high-sensitivity assay can detect the low-grade, chronic inflammation linked to long-term disease risk, as distinct from the large spikes seen with acute infection.",
+      "plausibilityMax": 300,
+      "referenceRange": {
+        "min": null,
+        "max": 5,
+        "unit": "mg/L"
+      }
+    },
+    {
+      "id": "alt",
+      "name": "ALT",
+      "fullName": "Alanine aminotransferase",
+      "category": "Liver",
+      "units": {
+        "default": "U/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 30,
+            "note": "Women target at or below 19 U/L."
+          },
+          "rationale": "The liver is central to metabolic health, and metabolic-associated fatty liver disease is common and frequently silent. ALT is tracked in the longevity cluster as an accessible signal of liver-cell stress, which often reflects fat accumulation tied to wider cardiometabolic risk.",
+          "subCategory": "Liver",
+          "studySummary": "Evidence is Moderate. Large observational studies associate higher ALT, even within the conventional reference range, with fatty liver disease and with cardiometabolic and mortality risk, and ALT is a standard component of liver assessment in guidelines. The limitations matter. ALT is neither sensitive nor specific, since significant liver fat and fibrosis can exist with a normal ALT, and the level fluctuates. Many laboratory upper limits are set higher than current evidence supports, particularly for women. It is best read alongside other liver markers and the FIB-4 score.",
+          "citation": {
+            "title": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27995906/"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "ALT, alanine aminotransferase, is an enzyme concentrated in liver cells. When liver cells are stressed or damaged, ALT leaks into the blood, so the level is a general indicator of liver-cell health rather than a measure of liver function as such.",
+      "plausibilityMax": 1000,
+      "referenceRange": {
+        "min": null,
+        "max": 50,
+        "unit": "U/L"
+      }
+    },
+    {
+      "id": "ast",
+      "name": "AST",
+      "fullName": "Aspartate aminotransferase",
+      "category": "Liver",
+      "units": {
+        "default": "U/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "max": 30,
+            "note": "Women target at or below 25 U/L."
+          },
+          "rationale": "AST is tracked in the longevity cluster primarily because it is a required input for the FIB-4 liver fibrosis score. On its own it adds modest liver context, and the AST to ALT ratio can shift the interpretation, but its main job here is to feed the fibrosis calculation.",
+          "subCategory": "Liver",
+          "studySummary": "Evidence supporting AST as a standalone longevity marker is Weak. It is less liver-specific than ALT, since strenuous exercise, muscle injury and red-cell breakdown all raise it, which limits its value in isolation. Its established role is as one of the four variables in FIB-4, a validated fibrosis-risk score. AST is best understood as a calculation input and a supporting liver signal rather than an independent risk marker.",
+          "citation": {
+            "title": "Loss of Life Expectancy by 10 Years or More From Elevated Aspartate Aminotransferase: Finding Aspartate Aminotransferase a Better Mortality Predictor for All-Cause and Liver-Related than Alanine Aminotransferase",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31425154/"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "AST, aspartate aminotransferase, is an enzyme found in liver cells but also in muscle and other tissues. Because it is less liver-specific than ALT, it is most useful interpreted alongside ALT and as an input into liver fibrosis scoring rather than on its own.",
+      "plausibilityMax": 1000,
+      "referenceRange": {
+        "min": null,
+        "max": 50,
+        "unit": "U/L"
+      }
+    },
+    {
+      "id": "platelets",
+      "name": "Platelets",
+      "fullName": "Platelet count",
+      "category": "Blood count",
+      "units": {
+        "default": "x10^9/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 150,
+            "max": 400
+          },
+          "rationale": "Platelet count is tracked in the longevity cluster as a required component of the FIB-4 fibrosis score. As liver scarring advances, the platelet count tends to fall, partly because the spleen enlarges and holds more platelets. It contributes to the fibrosis estimate rather than standing alone here.",
+          "subCategory": "Liver",
+          "studySummary": "Evidence for the platelet count as an isolated longevity marker is Weak, but its role inside FIB-4 is well validated. A falling platelet count is a recognised indirect sign of advanced liver disease and portal hypertension, and FIB-4 uses it alongside age, AST and ALT to estimate fibrosis risk. In this cluster the count should be read as a score input. Very high or very low values outside that context can have many unrelated causes and warrant separate clinical assessment.",
+          "citation": {
+            "title": "Age-sex-specific ranges of platelet count and all-cause mortality: prospective findings from the MOLI-SANI study",
+            "url": "https://doi.org/10.1182/blood-2016-01-692814"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "Platelets are small cell fragments in the blood that form clots to stop bleeding. The count is a routine blood-count value, and in this product it is used mainly as one of the inputs needed to calculate a liver fibrosis score.",
+      "plausibilityMax": 2000,
+      "referenceRange": {
+        "min": 150,
+        "max": 400,
+        "unit": "x10^9/L"
+      }
+    },
+    {
+      "id": "fib-4",
+      "name": "FIB-4",
+      "fullName": "Fibrosis-4 score",
+      "category": "Liver",
+      "units": {
+        "default": "index",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 1.3,
+            "note": "High threshold above 2.67."
+          },
+          "rationale": "Advanced liver fibrosis is the stage of fatty liver disease that most affects long-term outcomes, and it is usually silent. FIB-4 is tracked in the longevity cluster as a low-cost first-pass estimate of fibrosis risk, allowing a low score to provide reassurance and a high score to prompt further assessment.",
+          "subCategory": "Liver",
+          "studySummary": "Evidence is Moderate to Strong for FIB-4 as a rule-out tool. It was validated initially in viral hepatitis and is now widely used and endorsed in guidelines for metabolic-associated fatty liver disease, where a low score reliably excludes advanced fibrosis. Its weaknesses are known. The score performs less well in the intermediate range, accuracy drops in people under 35 and over 65 because age is built into the formula, and a result in the indeterminate or high band calls for imaging-based assessment rather than a conclusion from blood alone.",
+          "citation": {
+            "title": "Prognostic accuracy of FIB-4, NAFLD fibrosis score and APRI for NAFLD-related events: A systematic review",
+            "url": "https://doi.org/10.1111/liv.14669"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "FIB-4 is a calculated score that combines age, AST, ALT and platelet count to estimate the likelihood of significant liver fibrosis. It does not require a scan or biopsy and is designed mainly to rule out advanced scarring at low scores.",
+      "plausibilityMax": 20
+    },
+    {
+      "id": "creatinine",
+      "name": "Creatinine",
+      "fullName": "Serum creatinine",
+      "category": "Kidney",
+      "units": {
+        "default": "umol/L",
+        "alternates": [
+          "mg/dL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "min": 45,
+            "max": 110,
+            "note": "Men 60-110. Women 45-90."
+          },
+          "rationale": "Creatinine is tracked in the longevity cluster as the standard input for estimating glomerular filtration rate, the headline measure of kidney function. Kidney health is closely tied to cardiovascular and overall mortality risk, so this marker feeds a central longevity calculation.",
+          "subCategory": "Kidney",
+          "studySummary": "Evidence for creatinine-based filtration estimates as outcome predictors is Strong, but the marker itself has a structural limitation. Because creatinine production scales with muscle mass, a muscular person can have a higher creatinine and a falsely lower estimated GFR without any kidney problem, while low muscle mass does the reverse. Creatinine is reliable as a calculation input, and where muscle mass is unusual a cystatin C based estimate is the more accurate complement.",
+          "citation": {
+            "title": "Creatinine, cystatin C, muscle mass, and mortality: Findings from a primary and replication population-based cohort",
+            "url": "https://doi.org/10.1002/jcsm.13511"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "Creatinine is a waste product of normal muscle metabolism that the kidneys filter out of the blood. The blood level depends on both kidney filtration and muscle mass, which is why it is used as an input into estimated kidney function rather than read in isolation.",
+      "plausibilityMax": 1500,
+      "referenceRange": {
+        "min": 62,
+        "max": 106,
+        "unit": "umol/L"
+      }
+    },
+    {
+      "id": "egfr-cys",
+      "name": "eGFR cys",
+      "fullName": "Cystatin C estimated GFR",
+      "category": "Kidney",
+      "units": {
+        "default": "mL/min/1.73 m2",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 90
+          },
+          "rationale": "Kidney filtration is a strong predictor of long-term cardiovascular and mortality risk. Cystatin C based eGFR is tracked as a Tier 1 kidney marker because it is less distorted by muscle mass than creatinine, which makes it the more dependable filtration estimate in lean and in very muscular people alike.",
+          "subCategory": "Kidney",
+          "studySummary": "Evidence is Strong. Large cohort studies show that cystatin C based eGFR predicts cardiovascular events and mortality at least as well as, and often better than, creatinine-based estimates, and it reclassifies risk more accurately in people whose two estimates disagree. Guidelines now recommend cystatin C as a confirmatory or preferred filtration measure in defined situations. The main practical limitations are wider availability and cost, and cystatin C can be modestly influenced by thyroid status, inflammation and steroid exposure.",
+          "citation": {
+            "title": "Estimated Glomerular Filtration Rate, Albuminuria, and Adverse Outcomes: An Individual-Participant Data Meta-Analysis",
+            "url": "https://doi.org/10.1001/jama.2023.17002"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "Cystatin C estimated GFR uses cystatin C, a protein produced at a steady rate by nearly all cells and cleared by the kidneys, to estimate kidney filtration. Because cystatin C is largely independent of muscle mass, it can be more accurate than a creatinine-based estimate in some people.",
+      "plausibilityMax": 200,
+      "referenceRange": {
+        "min": 90,
+        "max": null,
+        "unit": "mL/min/1.73 m2"
+      }
+    },
+    {
+      "id": "urine-acr",
+      "name": "Urine ACR",
+      "fullName": "Urine albumin to creatinine ratio",
+      "category": "Kidney",
+      "units": {
+        "default": "mg/mmol",
+        "alternates": [
+          "mg/g"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "max": 3
+          },
+          "rationale": "Albumin leaking into urine is an early sign of kidney filtration-barrier stress and, more broadly, of small-vessel and endothelial dysfunction throughout the body. Urine ACR is tracked in the longevity cluster because it carries cardiovascular and kidney risk information beyond filtration rate alone.",
+          "subCategory": "Kidney",
+          "studySummary": "Evidence is Strong. Pooled analyses of large cohorts show that higher urine ACR independently predicts kidney disease progression, cardiovascular events and mortality across a continuous gradient, including at levels below the traditional microalbuminuria threshold. ACR and eGFR contribute complementary, additive risk information, which is why guidelines stage kidney risk using both. The practical caveats are that recent intense exercise, fever, urinary infection and menstruation can transiently raise albumin, so an isolated raised result is usually confirmed on a repeat sample.",
+          "citation": {
+            "title": "Estimated Glomerular Filtration Rate, Albuminuria, and Adverse Outcomes: An Individual-Participant Data Meta-Analysis",
+            "url": "https://doi.org/10.1001/jama.2023.17002"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity"
+      ],
+      "description": "Urine albumin-to-creatinine ratio measures the small amount of the protein albumin leaking into urine relative to creatinine. Albumin in the urine reflects the integrity of the kidney filtration barrier and of small blood vessels more generally.",
+      "plausibilityMax": 1000,
+      "referenceRange": {
+        "min": null,
+        "max": 2.5,
+        "unit": "mg/mmol"
+      }
+    },
+    {
+      "id": "vitamin-d",
+      "name": "Vitamin D",
+      "fullName": "25-OH vitamin D",
+      "category": "Micronutrients",
+      "units": {
+        "default": "nmol/L",
+        "alternates": [
+          "ng/mL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "min": 75,
+            "max": 125
+          },
+          "rationale": "Vitamin D has a recognised role in immune function and bone health, and low status is widespread, especially through UK winters. It is tracked as a supporting longevity marker because correcting genuine deficiency is plausibly worthwhile, even though it is not a primary mortality lever.",
+          "subCategory": "Immune Resilience",
+          "studySummary": "Evidence is Weak to Moderate for general longevity. Observational studies consistently link low vitamin D to worse health outcomes, but large randomised trials of supplementation have largely failed to reduce cardiovascular events, cancer or mortality in mostly replete populations, and Mendelian randomization does not support a causal role for most non-bone outcomes. The reasonable interpretation is that low vitamin D often marks poorer underlying health rather than causing it. Correcting deficiency is well justified for bone and immune reasons. Pushing levels higher for longevity is not evidence-supported.",
+          "citation": {
+            "title": "Vitamin D and mortality: Individual participant data meta-analysis of standardized 25-hydroxyvitamin D in 26916 individuals from a European consortium",
+            "url": "https://doi.org/10.1371/journal.pone.0170791"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 75,
+            "max": 125
+          },
+          "rationale": "Vitamin D supports calcium handling, bone mineralisation and muscle function. It is tracked as a Tier 1 movement marker because clear deficiency is associated with muscle weakness, bone fragility and a higher fall and fracture risk, all of which directly affect the ability to move and train safely.",
+          "subCategory": "Micronutrients (Movement)",
+          "studySummary": "Evidence is Moderate, and it depends heavily on starting status. Correcting deficiency improves muscle and bone outcomes, and severe deficiency causes measurable myopathy and osteomalacia. Trials of supplementation in people who are already replete show little or no benefit for strength or fracture prevention, and some high-dose trials found no benefit or even harm for falls. So the marker matters most for identifying and correcting a genuine deficiency. Within the optimal range, more is not better for movement.",
+          "citation": {
+            "title": "Vitamin D and mortality: Individual participant data meta-analysis of standardized 25-hydroxyvitamin D in 26916 individuals from a European consortium",
+            "url": "https://doi.org/10.1371/journal.pone.0170791"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 75,
+            "max": 125
+          },
+          "rationale": "Vitamin D receptors are present in brain tissue, and low status has been linked in population studies to low mood and to cognitive decline. It is tracked as a supporting mood and cognition marker, not a primary brain substrate.",
+          "subCategory": "Mood & Emotional Health",
+          "studySummary": "Evidence is Weak. Cross-sectional and cohort studies associate low vitamin D with depression and poorer cognition, but these designs cannot separate cause from consequence, since low mood and ill health both reduce sun exposure. Randomised trials of supplementation for depression and for cognitive outcomes have been largely negative. The honest reading is that low vitamin D is a non-specific marker of overall health in this context, and correcting deficiency is reasonable on general grounds rather than as a proven mood or cognition intervention.",
+          "citation": {
+            "title": "Vitamin D and mortality: Individual participant data meta-analysis of standardized 25-hydroxyvitamin D in 26916 individuals from a European consortium",
+            "url": "https://doi.org/10.1371/journal.pone.0170791"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 75,
+            "max": 125
+          },
+          "rationale": "Vitamin D is involved in skin-cell turnover and hair-follicle cycling, and the vitamin D receptor has a recognised role in the hair growth cycle. It is tracked in the appearance cluster as context for hair and skin status, since deficiency is common and easy to overlook.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence is Weak for appearance-specific outcomes. Observational studies report lower vitamin D in some people with hair-shedding conditions such as telogen effluvium and alopecia areata, and the receptor has a clear mechanistic role in follicle cycling. But the data are inconsistent and largely associative, and there is little robust trial evidence that raising vitamin D improves hair or skin in people who are not deficient. It is reasonable as a context marker, and the Tier 1 placement is generous relative to the strength of the appearance-specific evidence.",
+          "citation": {
+            "title": "Vitamin D and mortality: Individual participant data meta-analysis of standardized 25-hydroxyvitamin D in 26916 individuals from a European consortium",
+            "url": "https://doi.org/10.1371/journal.pone.0170791"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Vitamin D is a fat-soluble hormone-precursor made in skin on sun exposure and obtained from some foods. The blood test measures 25-hydroxyvitamin D, the main circulating form, which reflects overall vitamin D status and is reported in nmol/L in the UK.",
+      "plausibilityMax": 500,
+      "referenceRange": {
+        "min": 50,
+        "max": null,
+        "unit": "nmol/L"
+      }
+    },
+    {
+      "id": "tsh",
+      "name": "TSH",
+      "fullName": "Thyroid-stimulating hormone",
+      "category": "Thyroid",
+      "units": {
+        "default": "mIU/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 1.9,
+            "max": 2.9,
+            "note": "Lowest-risk band in the 2023 IPD meta-analysis."
+          },
+          "rationale": "Thyroid hormone sets the body's metabolic rate and influences heart, lipid and bone function. TSH is tracked as a Tier 1 longevity marker because both underactive and overactive thyroid states, including milder subclinical forms, are associated with cardiovascular and mortality risk.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Strong for overt thyroid dysfunction and Moderate for subclinical states. Overt hypothyroidism and hyperthyroidism have well-established effects on cardiovascular risk and are unambiguous reasons to detect an abnormal TSH. The 2023 IPD meta-analysis found the lowest cardiovascular and mortality risk around the 60th to 80th TSH percentiles, approximately 1.9 to 2.9 mIU/L. TSH is still best read as a screen for axis dysfunction, not a standalone value to fine-tune.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 1.9,
+            "max": 2.9,
+            "note": "Lowest-risk band in the 2023 IPD meta-analysis."
+          },
+          "rationale": "Thyroid hormone drives energy metabolism, exercise capacity and muscle and bone function. TSH is tracked as a Tier 1 movement marker because an abnormal thyroid state is a common and correctable cause of fatigue, weakness and reduced exercise tolerance.",
+          "subCategory": "Energy & Vitality",
+          "studySummary": "Evidence is Strong for thyroid dysfunction affecting energy and physical function. Overt hypothyroidism reliably causes fatigue, exercise intolerance and muscle complaints, and treating it resolves them. The evidence weakens for the subclinical range, where symptoms overlap heavily with many other causes and treatment trials in mildly abnormal TSH show inconsistent symptom benefit. The 1.9 to 2.9 mIU/L band follows the 2023 cardiovascular and mortality IPD meta-analysis. TSH is a high-value screen here for detecting genuine dysfunction, not a performance dial.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 1.9,
+            "max": 2.9,
+            "note": "Lowest-risk band in the 2023 IPD meta-analysis."
+          },
+          "rationale": "Thyroid hormone is essential for normal brain function, and thyroid dysfunction is a recognised reversible cause of cognitive slowing, low mood and sleep disturbance. TSH is tracked as a Tier 1 brain marker because it screens for one of the more treatable contributors to cognitive and mood complaints.",
+          "subCategory": "Cognitive Performance",
+          "studySummary": "Evidence is Strong for overt thyroid dysfunction affecting cognition and mood and Weak for the subclinical range. Clinically overt hypothyroidism and hyperthyroidism produce measurable cognitive and mood changes that improve with treatment. For subclinical thyroid states, observational links to cognition and mood are inconsistent, and treatment trials in older adults have generally shown no cognitive benefit. The 1.9 to 2.9 mIU/L band is anchored to cardiovascular and mortality data, so TSH remains a screen for thyroid dysfunction rather than a cognition-tuning marker.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 1.9,
+            "max": 2.9,
+            "note": "Lowest-risk band in the 2023 IPD meta-analysis."
+          },
+          "rationale": "Thyroid hormone influences skin turnover, hair growth, nail quality and body composition. TSH is tracked in the appearance cluster because thyroid dysfunction is a common and reversible cause of dry skin, diffuse hair shedding, brittle nails and unexplained weight change.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Strong that overt thyroid dysfunction affects skin, hair and body composition, and these features are part of the recognised clinical picture that improves with treatment. Diffuse hair shedding in particular is a well-documented consequence of thyroid imbalance. The 1.9 to 2.9 mIU/L band is anchored to cardiovascular and mortality data, while appearance-specific optimisation evidence is much weaker. TSH belongs in this cluster as a screen for thyroid dysfunction, not as a cosmetic target.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "TSH, thyroid-stimulating hormone, is released by the pituitary gland to tell the thyroid how much thyroid hormone to produce. Because the pituitary responds sensitively to thyroid hormone levels, TSH is the first-line screen for whether the thyroid axis is balanced.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 0.27,
+        "max": 4.2,
+        "unit": "mIU/L"
+      }
+    },
+    {
+      "id": "free-t4",
+      "name": "Free T4",
+      "fullName": "Free thyroxine",
+      "category": "Thyroid",
+      "units": {
+        "default": "pmol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 13.5,
+            "max": 14.8,
+            "note": "Approximate 20th-40th percentile of lab reference."
+          },
+          "rationale": "Free T4 is tracked in the longevity cluster as the confirmatory partner to TSH for assessing the thyroid axis. Together they distinguish a pituitary signalling issue from a true shortfall or excess of thyroid hormone, which sharpens the metabolic risk picture.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Strong for free T4 in defining thyroid dysfunction alongside TSH, the combination used in guidelines to classify thyroid disease. Some cohort studies report that free T4 at the higher end of the normal range associates with adverse cardiovascular and mortality signals, but this evidence is observational and inconsistent. The optimum band used here sits in the lower-middle of the reference range and reflects that pattern. It is a percentile-based framing from cohort data, not a hard outcome threshold.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 13.5,
+            "max": 14.8,
+            "note": "Approximate 20th-40th percentile of lab reference."
+          },
+          "rationale": "Free T4 reflects the thyroid hormone actually available to tissues that govern energy production and physical capacity. It is tracked as a Tier 1 movement marker because it confirms or clarifies a thyroid picture suggested by TSH when fatigue and reduced exercise tolerance are the concern.",
+          "subCategory": "Energy & Vitality",
+          "studySummary": "Evidence is Strong for free T4 plus TSH identifying thyroid dysfunction that affects energy and physical function, which is the validated clinical use. Evidence that fine-tuning free T4 within the normal range improves energy or performance is Weak and not supported by trials. The marker is most useful here as a confirmatory test for genuine dysfunction, interpreted together with TSH rather than as an independent performance dial.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 13.5,
+            "max": 14.8,
+            "note": "Approximate 20th-40th percentile of lab reference."
+          },
+          "rationale": "Free T4 indicates the thyroid hormone available to the brain, where it supports normal cognition and mood. It is tracked in the brain cluster as the confirmatory measure that clarifies whether a thyroid contribution to cognitive or mood symptoms is present.",
+          "subCategory": "Cognitive Performance",
+          "studySummary": "Evidence is Strong that abnormal free T4, interpreted with TSH, identifies thyroid dysfunction that can affect cognition and mood, and treatment of overt dysfunction reverses those effects. Within the normal range, evidence for a cognition or mood benefit from adjusting free T4 is Weak. As with TSH, the marker is valuable here as a screen to exclude a reversible thyroid factor rather than as a cognition-optimisation target.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 13.5,
+            "max": 14.8,
+            "note": "Approximate 20th-40th percentile of lab reference."
+          },
+          "rationale": "Free T4 reflects the thyroid hormone reaching skin, hair follicles and nails. It is tracked in the appearance cluster as the confirmatory test that clarifies a thyroid picture when skin dryness, hair shedding or nail changes raise the question.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Strong that thyroid dysfunction, defined by free T4 and TSH together, affects skin and hair, and these features improve when overt dysfunction is treated. There is no robust evidence that adjusting free T4 within the normal range improves appearance. The marker belongs in this cluster as part of a thyroid screen for skin and hair complaints, interpreted with TSH, rather than as a cosmetic optimisation value.",
+          "citation": {
+            "title": "The optimal healthy ranges of thyroid function defined by the risk of cardiovascular disease and mortality: systematic review and individual participant data meta-analysis",
+            "url": "https://doi.org/10.1016/S2213-8587(23)00227-9"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Free T4 measures the unbound, biologically available fraction of thyroxine, the main hormone the thyroid releases. It is used alongside TSH to clarify thyroid status, since TSH shows the pituitary signal and free T4 shows the hormone actually circulating.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 11.9,
+        "max": 21.6,
+        "unit": "pmol/L"
+      }
+    },
+    {
+      "id": "ferritin",
+      "name": "Ferritin",
+      "fullName": "Ferritin",
+      "category": "Iron",
+      "units": {
+        "default": "ng/mL",
+        "alternates": [
+          "ug/L"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "min": 30,
+            "max": 200,
+            "note": "Men 30-150. Women 30-120 pre-menopause, 30-200 post-menopause."
+          },
+          "rationale": "In the longevity cluster the concern is avoiding both extremes. Very low ferritin signals depleted iron stores, while high ferritin can reflect iron loading or, more often, chronic inflammation. The wide optimum band here is about staying clear of both ends rather than hitting a single performance target.",
+          "subCategory": "Chronic Inflammation",
+          "studySummary": "Evidence is Weak to Moderate and mixed. Hereditary haemochromatosis genetics confirm that genuine iron overload causes organ damage, and population studies associate both very low and very high ferritin with worse outcomes in a U-shaped pattern. But because ferritin rises with inflammation, much of the high-end mortality association reflects underlying inflammatory disease rather than iron itself, and Mendelian randomization on body iron and general mortality is not consistent. The wide longevity range reflects this uncertainty. The marker is most useful here for flagging clear outliers in either direction.",
+          "citation": {
+            "title": "Iron Metabolic Biomarkers and the Mortality Risk in the General Population: A Nationwide Population-Based Cohort Study",
+            "url": "https://academic.oup.com/jes/article/8/6/bvae063/7637764"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 50,
+            "max": 100,
+            "note": "Minimum 50 for endurance."
+          },
+          "rationale": "Iron is essential for haemoglobin, for oxygen-carrying capacity and for the muscle proteins and mitochondrial enzymes used in aerobic work. The endurance optimum sets a higher floor than a standard reference range because iron stores can be low enough to limit performance and recovery while still counting as normal on a lab report.",
+          "subCategory": "Iron Status (Performance)",
+          "studySummary": "Evidence is Moderate. Iron deficiency, with or without anaemia, is associated with reduced endurance capacity and greater fatigue in athletes, and the athlete iron-status literature supports a higher ferritin floor for performance contexts. The evidence is weaker for raising ferritin further in people who already have adequate stores, where added benefit is small or absent. The higher endurance floor is a sensible performance precaution rather than a hard outcome threshold, and ferritin should be read with TSAT and a blood count because inflammation can mask true depletion.",
+          "citation": {
+            "title": "Iron Status and Physical Performance in Athletes",
+            "url": "https://www.mdpi.com/2075-1729/13/10/2007"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 50,
+            "note": "Target above 75 when RLS symptoms are the context."
+          },
+          "rationale": "Iron supports oxygen delivery, neurotransmitter synthesis and myelin maintenance, all relevant to concentration, fatigue and sleep. In this cluster ferritin is tracked because low iron stores are linked to poor concentration, low mood and restless legs syndrome, particularly in menstruating women. It is a supporting marker here, not a primary brain substrate.",
+          "subCategory": "Cognitive Performance",
+          "studySummary": "Evidence is Weak to Moderate and largely observational. Iron deficiency is associated with fatigue, poor concentration and restless legs syndrome, and iron repletion in clearly deficient people, especially menstruating women, can improve these, with restless legs the best-supported link. Benefit in people who are already iron-replete is not established. Ferritin is also an acute-phase reactant, so a normal or high value does not rule out functional deficiency. Blood iron is a weak substrate for cognition compared with validated sleep, mood and cognitive measures, which carry the stronger signal in this cluster.",
+          "citation": {
+            "title": "Evidence-based and consensus clinical practice guidelines for the iron treatment of restless legs syndrome/Willis-Ekbom disease in adults and children: an IRLSSG task force report",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29425576/"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 40,
+            "aspirational": 70
+          },
+          "rationale": "Hair follicles are metabolically demanding and sensitive to iron supply, and low iron stores are a recognised contributor to diffuse hair shedding such as telogen effluvium. Ferritin is tracked in the appearance cluster as the iron anchor for hair status, with the optimum set above a bare-minimum reference floor.",
+          "subCategory": "Hair",
+          "studySummary": "Evidence is Weak to Moderate and contested. A systematic review and meta-analysis associates lower ferritin with nonscarring alopecia in women, and dermatology practice commonly uses a ferritin floor when assessing hair shedding. But studies disagree, some find no association, and there is limited high-quality trial evidence that raising ferritin regrows hair in people who are not deficient. The optimum here reflects a dermatology convention rather than a firm trial-derived threshold, so the Tier 1 placement overstates the strength of the underlying evidence.",
+          "citation": {
+            "title": "Iron Deficiency and Nonscarring Alopecia in Women: Systematic Review and Meta-Analysis",
+            "url": "https://doi.org/10.1159/000519952"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Ferritin is the body's main iron-storage protein, and the blood level broadly reflects total iron reserves. It is also an acute-phase reactant, meaning it rises with inflammation independently of iron, so a single value is interpreted with that context in mind.",
+      "plausibilityMax": 2000,
+      "referenceRange": {
+        "min": 30,
+        "max": 400,
+        "unit": "ng/mL"
+      }
+    },
+    {
+      "id": "tsat",
+      "name": "TSAT",
+      "fullName": "Transferrin saturation",
+      "category": "Iron",
+      "units": {
+        "default": "%",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "min": 20,
+            "max": 45
+          },
+          "rationale": "In the longevity cluster TSAT works mainly as a bridge to detecting hereditary iron overload. A persistently high TSAT is one of the earliest signals of haemochromatosis, an inherited and treatable condition that can cause organ damage if missed.",
+          "subCategory": "Hereditary / Genetic",
+          "studySummary": "Evidence is Strong for TSAT as a screening signal for hereditary haemochromatosis, where a raised TSAT, typically above the mid-forties percent, alongside raised ferritin is an established screening pattern endorsed in haematology guidance. As a general longevity marker outside iron-overload detection its independent value is limited. The honest framing is that TSAT earns its longevity place chiefly as a genetic-condition flag rather than as a continuous risk dial, and a single raised value is confirmed before drawing conclusions.",
+          "citation": {
+            "title": "Iron Metabolic Biomarkers and the Mortality Risk in the General Population: A Nationwide Population-Based Cohort Study",
+            "url": "https://academic.oup.com/jes/article/8/6/bvae063/7637764"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 25,
+            "max": 45,
+            "note": "Iron-sufficiency floor for endurance, not a TSAT-specific performance optimum."
+          },
+          "rationale": "TSAT reflects iron that is actually available for delivery, not just stored. The endurance optimum sets a higher functional floor because circulating iron supply, not reserves alone, supports the oxygen transport and aerobic enzyme activity that performance and recovery depend on.",
+          "subCategory": "Iron Status (Performance)",
+          "studySummary": "Evidence is Weak to Moderate for a TSAT-specific endurance threshold. The broader iron-deficiency and exercise literature supports a functional iron floor for athletes, and TSAT adds useful information when ferritin is hard to interpret because inflammation has raised it. But most performance studies use ferritin or haemoglobin as the primary measure, so the specific TSAT cut-off is an expert-derived functional floor rather than a trial-validated number. It is best read as a supporting iron-availability marker alongside ferritin and a blood count.",
+          "citation": {
+            "title": "Iron Status and Physical Performance in Athletes",
+            "url": "https://www.mdpi.com/2075-1729/13/10/2007"
+          }
+        },
+        "mind": {
+          "tier": 3,
+          "optimum": {
+            "min": 20,
+            "max": 45
+          },
+          "rationale": "TSAT is tracked in the brain cluster only as a contextual adjunct to ferritin. When iron status is being considered as a factor in fatigue, concentration or restless legs, TSAT can help clarify the picture, but it carries little independent cognitive meaning.",
+          "subCategory": "Cognitive Performance",
+          "studySummary": "Evidence is Weak. There is no direct body of evidence linking TSAT specifically to cognitive outcomes. Its role here is as a secondary iron-availability check that complements ferritin, particularly when ferritin is elevated by inflammation and may not reflect true iron status. As a Tier 3 marker it should not be read as a cognition signal in its own right, and validated sleep, mood and cognitive measures remain the meaningful substrates for this cluster.",
+          "citation": {
+            "title": "Iron Metabolic Biomarkers and the Mortality Risk in the General Population: A Nationwide Population-Based Cohort Study",
+            "url": "https://academic.oup.com/jes/article/8/6/bvae063/7637764"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 20,
+            "note": "Iron-deficiency cutoff; no appearance-outcome study defines a TSAT optimum."
+          },
+          "rationale": "TSAT is tracked in the appearance cluster as a supporting iron-availability marker for hair, used alongside ferritin. It can add context when iron supply to hair follicles is in question, especially where ferritin alone is ambiguous.",
+          "subCategory": "Hair",
+          "studySummary": "Evidence is Weak. The iron-and-hair literature centres on ferritin rather than TSAT, and direct evidence linking TSAT to hair outcomes is minimal. TSAT functions here as an adjunct that helps interpret iron status when inflammation complicates the ferritin reading. It is a contextual Tier 2 marker for hair, not an independent driver, and conclusions should rest on the overall iron picture rather than TSAT alone.",
+          "citation": {
+            "title": "Iron Metabolic Biomarkers and the Mortality Risk in the General Population: A Nationwide Population-Based Cohort Study",
+            "url": "https://academic.oup.com/jes/article/8/6/bvae063/7637764"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "TSAT, transferrin saturation, is the percentage of the iron-transport protein transferrin that is currently carrying iron. It indicates how much iron is actively available for use, complementing ferritin, which reflects storage.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 15,
+        "max": 45,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "haemoglobin",
+      "name": "Haemoglobin",
+      "fullName": "Haemoglobin",
+      "category": "Blood count",
+      "units": {
+        "default": "g/L",
+        "alternates": []
+      },
+      "clusters": {
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 120,
+            "max": 175,
+            "note": "Men 135-175. Women 120-155."
+          },
+          "rationale": "Oxygen delivery to working muscle is a direct determinant of aerobic capacity, and haemoglobin sets that ceiling. It is tracked as a Tier 1 endurance marker because a low level reduces the oxygen available during exercise and limits both performance and recovery.",
+          "subCategory": "Cardiorespiratory / Endurance",
+          "studySummary": "Evidence is Strong on physiology and Moderate clinically. The dependence of oxygen transport on haemoglobin is well established, and anaemia clearly reduces exercise capacity and is associated with greater fatigue, with correction of anaemia improving capacity. The relationship is not linear at the top, since pushing haemoglobin above the normal range does not safely add performance and raises blood viscosity. The marker is most informative for detecting a low level that is holding endurance back, interpreted with iron studies to identify the cause.",
+          "citation": {
+            "title": "The relationship between hemoglobin and VO2max: A systematic review and meta-analysis",
+            "url": "https://doi.org/10.1371/journal.pone.0292835"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 120,
+            "max": 175,
+            "note": "Men 135-175. Women 120-155."
+          },
+          "rationale": "Haemoglobin is tracked in the appearance cluster as a check for anaemia in the context of hair status. Anaemia and the iron deficiency that often underlies it can accompany diffuse hair shedding, so the count adds context to a hair assessment.",
+          "subCategory": "Hair",
+          "studySummary": "Evidence is Weak for a direct haemoglobin-to-hair link. Hair shedding is more closely studied in relation to iron stores than to haemoglobin itself, and anaemia is best seen here as a downstream sign that significant iron deficiency may be present. Haemoglobin is a useful supporting check in this cluster, but it is a late marker, since iron stores fall well before haemoglobin does. Iron studies give the earlier and more relevant signal for hair.",
+          "citation": {
+            "title": "The relationship between hemoglobin and VO2max: A systematic review and meta-analysis",
+            "url": "https://doi.org/10.1371/journal.pone.0292835"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "extended-performance",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "physical",
+        "aesthetics"
+      ],
+      "description": "Haemoglobin is the iron-containing protein in red blood cells that carries oxygen from the lungs to the tissues. The blood concentration, reported in g/L in the UK, reflects the blood's overall oxygen-carrying capacity.",
+      "plausibilityMax": 250,
+      "referenceRange": {
+        "min": 130,
+        "max": 180,
+        "unit": "g/L"
+      }
+    },
+    {
+      "id": "total-testosterone-men",
+      "name": "Total testosterone",
+      "fullName": "Total testosterone in men",
+      "category": "Hormones",
+      "units": {
+        "default": "nmol/L",
+        "alternates": [
+          "ng/dL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 7.4,
+            "max": 10.5,
+            "note": "Mortality mid-range framing."
+          },
+          "rationale": "In the longevity cluster the testosterone target is framed around mortality data rather than around symptoms or performance. Population studies suggest a mid-range zone associated with the lowest risk, which is why the longevity optimum sits lower than the functional band used elsewhere in the app.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Moderate and observational. Cohort studies and meta-analyses associate low testosterone in men with higher all-cause and cardiovascular mortality, often in a U-shaped or J-shaped pattern where both low and very high levels look less favourable. Whether low testosterone causes worse outcomes or marks poorer underlying health is unresolved, and Mendelian randomization is mixed. A large randomised trial found that testosterone therapy in symptomatic hypogonadal men did not increase major cardiovascular events, though it noted signals for arrhythmia and clots. The mid-range longevity target is a cautious reading of cohort data, not a treatment instruction.",
+          "citation": {
+            "title": "Associations of Testosterone and Related Hormones With All-Cause and Cardiovascular Mortality and Incident Cardiovascular Disease in Men: Individual Participant Data Meta-analyses",
+            "url": "https://doi.org/10.7326/M23-2781"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 15,
+            "max": 30
+          },
+          "rationale": "Testosterone supports muscle protein synthesis, lean mass, bone density and energy. The movement optimum uses a higher functional band than the longevity cluster because this cluster is concerned with the level associated with strength, body composition and vitality rather than with mortality framing.",
+          "subCategory": "Hormonal Balance",
+          "studySummary": "Evidence is Moderate to Strong on testosterone and muscle, with nuance. Harmonized cohort reference ranges support the physiological band, and controlled studies show a clear dose-dependent effect of testosterone on muscle mass and strength, which is robust at the upper physiological range and beyond. The evidence is weaker for symptom and performance gains from moving testosterone around within the normal range in men who are not hypogonadal. The functional band reflects a physiological reference range rather than a treatment target.",
+          "citation": {
+            "title": "Harmonized Reference Ranges for Circulating Testosterone Levels in Men of Four Cohort Studies in the United States and Europe",
+            "url": "https://doi.org/10.1210/jc.2016-2935"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 15,
+            "max": 30
+          },
+          "rationale": "Testosterone has recognised effects on mood, motivation and some aspects of cognition. It is tracked as a supporting brain marker because low androgen status can accompany low mood and reduced drive, though it is not a primary cognitive substrate.",
+          "subCategory": "Sex Hormones (Brain)",
+          "studySummary": "Evidence is Weak to Moderate. Harmonized cohort reference ranges support the physiological band. Observational studies link low testosterone with low mood and reduced wellbeing in men, and randomised trials in hypogonadal men show a modest mood benefit from treatment. The cognitive evidence is weaker, and effects on mood and cognition from optimising within the normal range are not established. It is a reasonable supporting marker here, with mood and cognitive measures carrying the stronger signal.",
+          "citation": {
+            "title": "Harmonized Reference Ranges for Circulating Testosterone Levels in Men of Four Cohort Studies in the United States and Europe",
+            "url": "https://doi.org/10.1210/jc.2016-2935"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 15,
+            "max": 30
+          },
+          "rationale": "Testosterone shapes body composition by supporting lean mass and influencing fat distribution, and it underlies androgen-dependent features. It is tracked in the appearance cluster as the hormonal substrate behind muscle definition and body composition, using the functional band rather than the longevity framing.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Moderate. Harmonized cohort reference ranges support the physiological band, and controlled studies show testosterone improves lean mass and reduces fat mass in a dose-dependent way. The strongest effects come from clear hypogonadism correction or higher exposures, and the appearance benefit of fine-tuning within the normal range is less well evidenced. Testosterone also drives androgen-dependent skin and hair traits, where higher is not automatically better. The marker is interpreted alongside SHBG and free testosterone.",
+          "citation": {
+            "title": "Harmonized Reference Ranges for Circulating Testosterone Levels in Men of Four Cohort Studies in the United States and Europe",
+            "url": "https://doi.org/10.1210/jc.2016-2935"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Total testosterone measures all the testosterone in the blood, both the fraction bound to carrier proteins and the small unbound fraction. In men it is the headline measure of androgen status, and it is reported in nmol/L in the UK.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 6,
+        "max": 27,
+        "unit": "nmol/L"
+      }
+    },
+    {
+      "id": "free-testosterone-men",
+      "name": "Free testosterone",
+      "fullName": "Free testosterone in men",
+      "category": "Hormones",
+      "units": {
+        "default": "nmol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 0.225
+          },
+          "rationale": "Free testosterone is tracked in the longevity cluster because it reflects the biologically active androgen fraction, which can diverge from total testosterone when SHBG is high or low. It refines the hormonal-axis picture that feeds into long-term metabolic and vitality assessment.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Weak to Moderate. Calculated free testosterone is a useful refinement when SHBG is abnormal, and it tracks androgen status more faithfully than total testosterone in those situations. But it is a calculated value whose accuracy depends on the equation and the input assays, and the outcome evidence for a specific free testosterone longevity target is thinner than for total testosterone. It is best read as a clarifying marker interpreted with total testosterone and SHBG rather than as a standalone risk dial.",
+          "citation": {
+            "title": "European Academy of Andrology (EAA) guidelines on investigation, treatment and monitoring of functional hypogonadism in males",
+            "url": "https://doi.org/10.1111/andr.12770"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 0.225
+          },
+          "rationale": "Free testosterone is the fraction able to act on muscle and bone, so it is tracked as a Tier 1 movement marker for androgen status relevant to strength, lean mass and energy, especially when SHBG distorts the total reading.",
+          "subCategory": "Hormonal Balance",
+          "studySummary": "Evidence is Weak to Moderate for free testosterone specifically. The muscle and strength evidence base is built mainly on total testosterone exposure, and free testosterone adds value chiefly as a clarifying measure when SHBG is high or low. As a calculated value it carries the uncertainty of its inputs and its equation. It is most useful here interpreted together with total testosterone and SHBG rather than as an independent performance threshold.",
+          "citation": {
+            "title": "European Academy of Andrology (EAA) guidelines on investigation, treatment and monitoring of functional hypogonadism in males",
+            "url": "https://doi.org/10.1111/andr.12770"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 0.225
+          },
+          "rationale": "Free testosterone reflects the active androgen reaching the brain, where androgens have recognised effects on mood and drive. It is tracked in the brain cluster as the bioavailable measure that clarifies androgen status when SHBG complicates the total reading.",
+          "subCategory": "Sex Hormones (Brain)",
+          "studySummary": "Evidence is Weak. The mood and cognition evidence for androgens is itself modest and is based mostly on total testosterone, and there is little that isolates free testosterone as a brain marker. Its role here is to refine androgen assessment when SHBG is unusual. As a calculated value it should be read with total testosterone and SHBG, and mood and cognitive measures remain the stronger substrates for this cluster.",
+          "citation": {
+            "title": "European Academy of Andrology (EAA) guidelines on investigation, treatment and monitoring of functional hypogonadism in males",
+            "url": "https://doi.org/10.1111/andr.12770"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 0.225
+          },
+          "rationale": "Free testosterone is the active androgen fraction driving androgen-dependent features and supporting body composition. It is tracked in the appearance cluster as the bioavailable hormonal substrate, particularly useful when SHBG shifts the total testosterone reading.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Weak to Moderate. Free or bioavailable androgen measures are clinically relevant to androgen-dependent skin and hair features and to body composition, and they clarify status when SHBG is abnormal. The specific outcome evidence for a free testosterone appearance target is limited, and the value is calculated rather than measured directly. It belongs in this cluster as a refining hormonal substrate marker, interpreted alongside total testosterone, SHBG and the free androgen index.",
+          "citation": {
+            "title": "European Academy of Andrology (EAA) guidelines on investigation, treatment and monitoring of functional hypogonadism in males",
+            "url": "https://doi.org/10.1111/andr.12770"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Free testosterone is the small fraction of testosterone not bound to carrier proteins and therefore available to act on tissues. It is usually a calculated value derived from total testosterone, SHBG and albumin, and it can reveal androgen status that total testosterone alone obscures.",
+      "plausibilityMax": 2,
+      "referenceRange": {
+        "min": 0.17,
+        "max": 0.66,
+        "unit": "nmol/L"
+      }
+    },
+    {
+      "id": "shbg",
+      "name": "SHBG",
+      "fullName": "Sex hormone-binding globulin",
+      "category": "Hormones",
+      "units": {
+        "default": "nmol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 20,
+            "max": 90,
+            "note": "Men 20-60. Women 30-90."
+          },
+          "rationale": "SHBG is tracked in the longevity cluster for two reasons. It is required to calculate free testosterone, and the level itself reflects metabolic and liver status, since low SHBG is closely tied to insulin resistance. It is both a calculation input and a metabolic signal.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Moderate to Strong for the metabolic link. Low SHBG is consistently associated with insulin resistance and incident type 2 diabetes in cohort studies, and Mendelian randomization supports a causal relationship between SHBG and diabetes risk. SHBG is also essential for accurate free testosterone calculation. The nuance is that SHBG is partly a marker of underlying metabolic and liver state rather than an independent lever, so it is most informative read alongside insulin, glucose and liver markers.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 20,
+            "max": 90,
+            "note": "Men 20-60. Women 30-90."
+          },
+          "rationale": "SHBG is tracked as a Tier 1 movement marker because it determines how much testosterone is free to support muscle and bone, and because a low level flags the insulin-resistant metabolic state that works against good body composition and recovery.",
+          "subCategory": "Hormonal Balance",
+          "studySummary": "Evidence is Moderate. SHBG is needed to derive free testosterone, and its strong observational link to insulin resistance makes a low value a useful metabolic flag in this cluster. The direct evidence connecting SHBG to physical performance is indirect, working through free androgen availability and through the metabolic state it reflects. It is best interpreted as a context and calculation marker alongside testosterone and the insulin-resistance markers, not as a performance target in itself.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 20,
+            "max": 90,
+            "note": "Men 20-60. Women 30-90."
+          },
+          "rationale": "SHBG is tracked in the brain cluster mainly because it is needed to calculate free testosterone, the bioavailable androgen relevant to mood and drive. It also reflects the metabolic state, which connects to the metabolic-cognitive themes in this cluster.",
+          "subCategory": "Sex Hormones (Brain)",
+          "studySummary": "Evidence is Weak for SHBG as a direct brain marker. There is no substantial body of evidence linking SHBG itself to cognition or mood. Its role here is as a required input for free testosterone and as a secondary metabolic signal. It should be read as a calculation and context marker rather than a cognitive one, with mood and cognitive measures providing the meaningful substrate.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 20,
+            "max": 90,
+            "note": "Men 20-60. Women 30-90."
+          },
+          "rationale": "SHBG strongly influences how much androgen is free to act on skin and hair follicles. A low SHBG raises free androgen exposure, which is relevant to androgen-driven skin and hair patterns, so it is tracked as a key input for the hyperandrogen picture.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Moderate. SHBG is a core component of the free androgen index and of free testosterone, both used clinically to assess androgen-driven skin and hair features such as acne and hirsutism. Low SHBG, often reflecting insulin resistance, raises free androgen availability, which is a recognised contributor to these features. SHBG is best read here as part of the calculated androgen picture rather than as a standalone appearance marker.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "SHBG, sex hormone-binding globulin, is a liver-produced protein that binds testosterone and oestrogen in the blood and controls how much is free to act on tissues. Its level is also influenced by insulin, thyroid status and liver health, so it carries metabolic information beyond hormones.",
+      "plausibilityMax": 300,
+      "referenceRange": {
+        "min": 18.3,
+        "max": 54.1,
+        "unit": "nmol/L"
+      }
+    },
+    {
+      "id": "morning-cortisol",
+      "name": "Morning cortisol",
+      "fullName": "Morning serum cortisol",
+      "category": "Hormones",
+      "units": {
+        "default": "nmol/L",
+        "alternates": [
+          "ug/dL"
+        ]
+      },
+      "clusters": {
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 170,
+            "max": 500,
+            "note": "Diagnostic reference interval for normal adrenal function, not an outcome-derived optimum."
+          },
+          "rationale": "Cortisol influences energy availability, inflammation and recovery from training. Morning cortisol is tracked as a supporting recovery marker, with the idea that markedly abnormal values can accompany states such as significant overtraining or adrenal dysfunction.",
+          "subCategory": "Recovery",
+          "studySummary": "Evidence is Weak for morning cortisol as a recovery or overtraining marker. A single morning measurement is a poor readout of the dynamic stress axis, since cortisol varies hour to hour, day to day, and with sleep, illness and acute exercise. Research on overtraining shows inconsistent cortisol findings and no reliable single-value threshold. It is most useful for detecting a clearly abnormal adrenal picture rather than for fine-tuning recovery, and the result should be interpreted cautiously and in context.",
+          "citation": {
+            "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+            "url": "https://doi.org/10.1210/jc.2015-1710"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 170,
+            "max": 500,
+            "note": "Diagnostic reference interval for normal adrenal function, not an outcome-derived optimum."
+          },
+          "rationale": "Cortisol is central to the body's stress response, and the appeal of morning cortisol in this cluster is as a window onto stress-axis function. It is tracked as a supporting stress marker, with the explicit caveat that it reads chronic stress poorly.",
+          "subCategory": "Stress & Resilience",
+          "studySummary": "Evidence is Weak for a single morning cortisol as a chronic-stress marker. Chronic stress affects the shape of the daily cortisol rhythm rather than one timepoint, and research on stress, mood and resilience uses curves, the waking response and repeated sampling rather than a single value. A morning measurement is a reasonable screen for grossly abnormal adrenal output but is close to uninformative about everyday stress load. This is an exploratory and evidence-thin use, and the result should not be over-interpreted.",
+          "citation": {
+            "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+            "url": "https://doi.org/10.1210/jc.2015-1710"
+          }
+        },
+        "aesthetics": {
+          "tier": 3,
+          "optimum": {
+            "min": 170,
+            "max": 500,
+            "note": "Diagnostic reference interval for normal adrenal function, not an outcome-derived optimum."
+          },
+          "rationale": "Sustained high cortisol can promote central fat storage and affect skin, which is the rationale for including morning cortisol in the appearance cluster. It is a Tier 3 contextual marker only, reflecting how weak the link is.",
+          "subCategory": "Body Composition (Aesthetic)",
+          "studySummary": "Evidence is Weak. Pathologically high cortisol, as in Cushing syndrome, clearly affects body composition and skin, but that is a distinct clinical state, not what a single morning cortisol within the normal range reflects. There is no reliable evidence that morning cortisol predicts everyday body composition or skin appearance. As a Tier 3 marker it should be read as weak context only, and not as a meaningful appearance signal.",
+          "citation": {
+            "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+            "url": "https://doi.org/10.1210/jc.2015-1710"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Morning cortisol measures the main stress and energy-regulating adrenal hormone at its natural daily peak, shortly after waking. A single morning value is mainly a screen for whether overall cortisol production is broadly adequate or clearly abnormal.",
+      "plausibilityMax": 2000,
+      "referenceRange": {
+        "min": 133,
+        "max": 537,
+        "unit": "nmol/L"
+      }
+    },
+    {
+      "id": "ck",
+      "name": "CK",
+      "fullName": "Creatine kinase",
+      "category": "Recovery",
+      "units": {
+        "default": "U/L",
+        "alternates": []
+      },
+      "clusters": {
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "max": 200,
+            "note": "Women target below 170 U/L. Trend matters more than one value."
+          },
+          "rationale": "CK rises when muscle is worked hard, so it is tracked as a supporting recovery marker. A persistently or markedly elevated value can suggest that muscle is being loaded faster than it is recovering, which is relevant to managing training and recovery.",
+          "subCategory": "Recovery",
+          "studySummary": "Evidence is Weak to Moderate. CK reliably increases after intense or eccentric exercise, which makes it a genuine marker of recent muscle load. Its weakness as a recovery tool is large inter-individual variability, since the same session produces very different CK responses between people, and the level is also affected by muscle mass, ethnicity and recent activity. There is no reliable absolute threshold for adequate recovery, so CK is best interpreted as a personal trend against a known baseline rather than against a fixed cut-off.",
+          "citation": {
+            "title": "Post-exercise creatine kinase variability: a literature review",
+            "url": "https://doi.org/10.11613/BM.2025.020502"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "physical"
+      ],
+      "description": "CK, creatine kinase, is an enzyme found mainly in muscle that leaks into the blood when muscle fibres are stressed or damaged. The level rises after intense or unaccustomed exercise and is used as a general signal of recent muscle load.",
+      "plausibilityMax": 10000,
+      "referenceRange": {
+        "min": 40,
+        "max": 320,
+        "unit": "U/L"
+      }
+    },
+    {
+      "id": "magnesium",
+      "name": "Magnesium",
+      "fullName": "Serum magnesium",
+      "category": "Micronutrients",
+      "units": {
+        "default": "mmol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 0.85,
+            "max": 1
+          },
+          "rationale": "Magnesium is involved in muscle contraction, energy metabolism and bone health, all relevant to movement. It is tracked here as a supporting marker, with the clear caveat that serum magnesium is a weak window onto the body's actual magnesium status.",
+          "subCategory": "Micronutrients (Movement)",
+          "studySummary": "Evidence is Weak for serum magnesium as a movement marker. The mineral's physiological importance for muscle and bone is well established, but the blood test is the problem. Serum magnesium is tightly regulated and can stay normal despite low body stores, so it misses moderate depletion. Observational links between magnesium and muscle or bone outcomes use intake or other measures more than serum levels. A normal serum result here is reassuring only about overt deficiency, not about optimisation, and a low result is more meaningful than a normal one.",
+          "citation": {
+            "title": "Quantitative Association Between Serum/Dietary Magnesium and Cardiovascular Disease/Coronary Heart Disease Risk: A Dose-Response Meta-analysis of Prospective Cohort Studies",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31815866/"
+          }
+        },
+        "mind": {
+          "tier": 3,
+          "optimum": {
+            "min": 0.85,
+            "max": 1
+          },
+          "rationale": "Magnesium has a recognised role in nerve signalling and has been studied in relation to mood and sleep. It appears in the brain cluster as a Tier 3 contextual marker, reflecting both its biological plausibility and the weakness of the blood test.",
+          "subCategory": "Mood & Emotional Health",
+          "studySummary": "Evidence is Weak. Some observational studies and small trials suggest associations between magnesium and mood or sleep, but the findings are inconsistent and the serum measurement does not reliably reflect body magnesium status. As a Tier 3 marker, serum magnesium should be read as weak context only. A clearly low value may be worth noting, but a normal result tells you little about whether magnesium status is relevant to mood or sleep.",
+          "citation": {
+            "title": "Quantitative Association Between Serum/Dietary Magnesium and Cardiovascular Disease/Coronary Heart Disease Risk: A Dose-Response Meta-analysis of Prospective Cohort Studies",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31815866/"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "physical",
+        "mind"
+      ],
+      "description": "Magnesium is a mineral essential for muscle and nerve function, energy production and bone structure. Serum magnesium measures only the small fraction of body magnesium in the blood, most of which is held in bone and inside cells, so it is an insensitive guide to total status.",
+      "plausibilityMax": 3,
+      "referenceRange": {
+        "min": 0.7,
+        "max": 1,
+        "unit": "mmol/L"
+      }
+    },
+    {
+      "id": "homocysteine",
+      "name": "Homocysteine",
+      "fullName": "Homocysteine",
+      "category": "Methylation",
+      "units": {
+        "default": "umol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "max": 10
+          },
+          "rationale": "Homocysteine is tracked in the longevity cluster as a surrogate for B-vitamin status and methylation, and historically as a cardiovascular risk marker. A raised value is most useful as a prompt to look at folate and B12 status rather than as a target in itself.",
+          "subCategory": "Cardiovascular",
+          "studySummary": "Evidence is Contested for homocysteine as a causal cardiovascular factor. Observational studies associate higher homocysteine with cardiovascular disease, but Mendelian randomization gives weak and inconsistent support for causation, and large randomised trials that lowered homocysteine with B vitamins did not reduce cardiovascular events. The reasonable interpretation is that homocysteine is a marker, often of B-vitamin status, rather than a vascular lever. It earns its Tier 2 place as a methylation and B-vitamin surrogate, with the causal cardiovascular story explicitly unproven.",
+          "citation": {
+            "title": "Association between Homocysteine Levels and All-cause Mortality: A Dose-Response Meta-Analysis of Prospective Studies",
+            "url": "https://doi.org/10.1038/s41598-017-05205-3"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "max": 10,
+            "aspirational": 8
+          },
+          "rationale": "Homocysteine sits at a junction of the methylation pathways that the brain uses for neurotransmitter synthesis and maintenance, and elevated levels have been studied in relation to cognitive decline. It is tracked in the brain cluster as a methylation and B-vitamin readout relevant to long-term cognition.",
+          "subCategory": "Methylation / Neurotransmitter",
+          "studySummary": "Evidence is Moderate, with caveats. Observational studies consistently associate higher homocysteine with faster cognitive decline and greater dementia risk. One notable randomised trial found that B-vitamin treatment slowed brain atrophy specifically in older people with raised homocysteine and mild cognitive impairment, which supports the marker's usefulness, though broader B-vitamin cognition trials have been mixed. The honest position is that homocysteine is a reasonable methylation and B-vitamin surrogate for brain health, but its independent causal role in cognition is not settled, and the Tier 1 placement reflects this surrogate value rather than proven causation.",
+          "citation": {
+            "title": "Homocysteine and Dementia: An International Consensus Statement",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29480200/"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "longevity",
+        "mind"
+      ],
+      "description": "Homocysteine is an amino acid produced during normal metabolism and cleared by pathways that depend on folate, vitamin B12 and vitamin B6. A raised level is mainly a sensitive surrogate for low status of those B vitamins or for impaired methylation.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 2,
+        "max": 14.2,
+        "unit": "umol/L"
+      }
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Vitamin B12",
+      "fullName": "Total vitamin B12",
+      "category": "Micronutrients",
+      "units": {
+        "default": "pg/mL",
+        "alternates": [
+          "pmol/L"
+        ]
+      },
+      "clusters": {
+        "physical": {
+          "tier": 1,
+          "optimum": {
+            "min": 300,
+            "note": "Equivalent target above 221 pmol/L."
+          },
+          "rationale": "B12 is needed for healthy red blood cells and for nerve function, both of which underpin energy and coordinated movement. It is tracked as a Tier 1 movement marker because deficiency is a recognised and reversible cause of fatigue, weakness and nerve symptoms.",
+          "subCategory": "Micronutrients (Movement)",
+          "studySummary": "Evidence is Strong for B12 deficiency causing fatigue, anaemia and neuropathy, and these features improve when a genuine deficiency is corrected, which is the established clinical picture. The evidence is Weak for any movement or energy benefit from raising B12 in people who are already replete. Total B12 also has accuracy limits, since it can read normal despite functional deficiency. The marker matters most for detecting and correcting true deficiency, and an active B12 or methylmalonic acid test can clarify a borderline result.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 300,
+            "note": "Equivalent target above 221 pmol/L."
+          },
+          "rationale": "B12 is essential for myelin maintenance and for the methylation reactions the brain uses, and deficiency is a recognised reversible cause of cognitive change and low mood. It is tracked as a Tier 1 brain marker because a genuine shortfall is both consequential and correctable.",
+          "subCategory": "Substrate Nutrients (Brain)",
+          "studySummary": "Evidence is Strong that B12 deficiency can cause cognitive impairment, mood disturbance and neurological signs, and that correcting an established deficiency can reverse or halt these effects, particularly when caught early. The evidence is Weak for cognitive benefit from raising B12 in people who are not deficient, and B-vitamin trials in replete populations have not shown cognitive gains. Total B12 can also miss functional deficiency. The marker's value is in identifying a real deficiency, with active B12 helpful when the total result is equivocal.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 300,
+            "note": "Equivalent target above 221 pmol/L."
+          },
+          "rationale": "B12 supports the rapidly dividing cells of hair follicles and is involved in skin pigmentation pathways. It is tracked as a supporting appearance marker because deficiency can accompany hair shedding and pigmentary changes.",
+          "subCategory": "Hair",
+          "studySummary": "Evidence is Weak for an appearance-specific role. B12 deficiency is reported alongside hair shedding and pigmentary changes in clinical and observational descriptions, and it is part of a standard work-up when diffuse shedding is investigated. But the data are largely associative, and there is little robust evidence that raising B12 improves hair or skin in people who are not deficient. It is a reasonable supporting marker for the cluster, useful mainly to exclude a genuine deficiency rather than as a cosmetic lever.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        }
+      },
+      "panels": [
+        "essentials",
+        "routine-basic"
+      ],
+      "clusterTags": [
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Vitamin B12 is a micronutrient essential for red blood cell formation, nerve insulation and DNA synthesis. The standard test measures total B12 in the blood, which includes both the active fraction and an inactive bound fraction, so it can sometimes look normal despite a functional shortfall.",
+      "plausibilityMax": 5000,
+      "referenceRange": {
+        "min": 180,
+        "max": 900,
+        "unit": "pg/mL"
+      }
+    },
+    {
+      "id": "active-b12",
+      "name": "Active B12",
+      "fullName": "Holotranscobalamin",
+      "category": "Micronutrients",
+      "units": {
+        "default": "pmol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 50
+          },
+          "rationale": "Active B12 is tracked in the movement cluster as a more sensitive measure of usable B12 than the total test. Because B12 status underpins energy and nerve function, the active fraction can flag a developing shortfall behind fatigue before the total level falls.",
+          "subCategory": "Energy & Vitality",
+          "studySummary": "Evidence is Moderate that active B12 is a more sensitive early marker of B12 status than total B12, since it measures the bioavailable fraction and tends to fall earlier in depletion. The evidence that it predicts energy or physical outcomes specifically is Weak and indirect, resting on the broader B12 and fatigue literature. It is best used as a refining test for B12 status in this cluster, particularly when a total B12 result is borderline, rather than as a direct performance marker.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 50
+          },
+          "rationale": "For the brain cluster the appeal of active B12 is that neurological consequences of B12 deficiency depend on the B12 actually available to cells. The active fraction is tracked because it can detect a functional shortfall relevant to nerve and cognitive health earlier than total B12.",
+          "subCategory": "Substrate Nutrients (Brain)",
+          "studySummary": "Evidence is Moderate that active B12 detects functional B12 depletion earlier and more specifically than total B12, which is the main argument for using it where neurological status is the concern. Direct evidence that active B12 predicts cognitive outcomes is Weak, and it inherits the wider uncertainty about B12 optimisation in people who are not deficient. It is best read here as a sensitive B12-status test that clarifies a borderline total result, with cognitive measures remaining the stronger substrate.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 50
+          },
+          "rationale": "Active B12 is tracked in the appearance cluster as a more sensitive read on usable B12 status, which is relevant where B12 is being considered as context for hair or skin. It refines the total B12 picture rather than adding a separate appearance signal.",
+          "studySummary": "Evidence is Weak for active B12 in an appearance context. There is no appearance-specific evidence base for the active fraction, and its value is simply that it detects B12 depletion earlier than total B12. The broader B12-and-hair evidence is itself weak and associative. Active B12 is best used here only to clarify B12 status when a total result is borderline, not as a meaningful skin or hair marker in its own right.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development (BOND): Vitamin B-12 Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30500928/"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "Active B12, also called holotranscobalamin, is the fraction of vitamin B12 bound to transcobalamin and therefore available for cells to take up and use. It reflects the usable B12 supply and can detect a shortfall earlier than total B12.",
+      "plausibilityMax": 300,
+      "referenceRange": {
+        "min": 25,
+        "max": 165,
+        "unit": "pmol/L"
+      }
+    },
+    {
+      "id": "rbc-folate",
+      "name": "RBC folate",
+      "fullName": "Red blood cell folate",
+      "category": "Micronutrients",
+      "units": {
+        "default": "nmol/L",
+        "alternates": [
+          "ng/mL"
+        ]
+      },
+      "clusters": {
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 340
+          },
+          "rationale": "Folate is needed to produce healthy red blood cells and to support cell division, both relevant to oxygen delivery and energy. RBC folate is tracked as a supporting movement marker because it gives a stable, longer-term picture of folate status.",
+          "subCategory": "Micronutrients (Movement)",
+          "studySummary": "Evidence is Moderate that folate deficiency impairs red cell production and causes a megaloblastic anaemia that reduces energy and exercise capacity, and that RBC folate reflects longer-term status more reliably than serum folate. The evidence for any movement or energy benefit from raising folate in replete people is Weak. The marker is most informative for detecting a genuine deficiency, and it should be interpreted alongside B12, since the two deficiencies overlap and interact.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development—Folate Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26451605/"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 340
+          },
+          "rationale": "Folate is a core substrate in the one-carbon cycle that the brain uses for neurotransmitter synthesis and methylation, and it works closely with B12 and homocysteine metabolism. It is tracked as a Tier 1 brain marker because folate status is part of this methylation picture.",
+          "subCategory": "Substrate Nutrients (Brain)",
+          "studySummary": "Evidence is Moderate. Folate deficiency is an established reversible cause of cognitive and mood symptoms, and folate is central to the one-carbon and homocysteine pathways linked to brain health. However, randomised trials of folate, alone or with other B vitamins, have shown inconsistent cognitive benefit in people who are not deficient. The marker's Tier 1 placement reflects its substrate role in methylation rather than proven cognitive optimisation. It is most useful for detecting genuine deficiency and is best read with B12 and homocysteine.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development—Folate Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26451605/"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 340
+          },
+          "rationale": "Folate supports the rapid cell division of hair follicles, and deficiency can occur alongside hair shedding. RBC folate is tracked as a supporting appearance marker, often considered together with B12 and iron when hair status is assessed.",
+          "subCategory": "Hair",
+          "studySummary": "Evidence is Weak for a folate-specific appearance role. Folate deficiency is sometimes reported in association with hair shedding and is part of a broad micronutrient work-up, but the link is associative and folate rarely the sole factor. There is little robust evidence that raising folate improves hair or skin in people who are not deficient. RBC folate is a reasonable supporting marker for the cluster, useful mainly to identify a genuine co-deficiency rather than as a cosmetic lever.",
+          "citation": {
+            "title": "Biomarkers of Nutrition for Development—Folate Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26451605/"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "RBC folate measures folate held inside red blood cells, which reflects folate status over the preceding months rather than recent intake. Folate is essential for DNA synthesis, red blood cell production and the one-carbon metabolism that supports methylation.",
+      "plausibilityMax": 3000
+    },
+    {
+      "id": "omega-3-index",
+      "name": "Omega-3 Index",
+      "fullName": "EPA plus DHA in red blood cells",
+      "category": "Fatty acids",
+      "units": {
+        "default": "%",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 8
+          },
+          "rationale": "A higher Omega-3 Index has been associated in population studies with lower cardiovascular and all-cause mortality. It is tracked in the longevity cluster as a stable marker of long-term marine omega-3 status, framed around a general cardiovascular and longevity target.",
+          "studySummary": "Evidence is Moderate and partly contested. Prospective cohort studies consistently associate a higher Omega-3 Index with lower risk of sudden cardiac death and all-cause mortality, which is the basis for the target. However, randomised trials of omega-3 supplementation give conflicting results, with a large high-dose EPA trial showing cardiovascular benefit while several EPA plus DHA trials were neutral. So the observational picture is favourable and the trial picture is mixed. The Index is a credible status marker, but it should not be presented as a guaranteed lever for longevity.",
+          "citation": {
+            "title": "Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies",
+            "url": "https://doi.org/10.1038/s41467-021-22370-2"
+          }
+        },
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 8
+          },
+          "rationale": "Omega-3 fatty acids are incorporated into cell membranes and have anti-inflammatory properties, which is the basis for tracking the Index as a supporting recovery and joint marker. It is a Tier 2 movement marker, reflecting context rather than a primary performance driver.",
+          "subCategory": "Micronutrients (Movement)",
+          "studySummary": "Evidence is Weak for omega-3 status and movement outcomes. Some small trials and mechanistic work suggest omega-3 intake may modestly influence muscle soreness, recovery markers or joint comfort, but the findings are inconsistent and the effect sizes small, and most studies use supplementation rather than the Index itself. There is no reliable performance threshold. The Index is a reasonable supporting marker of omega-3 status in this cluster, with the recovery and joint evidence honestly described as thin.",
+          "citation": {
+            "title": "Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies",
+            "url": "https://doi.org/10.1038/s41467-021-22370-2"
+          }
+        },
+        "mind": {
+          "tier": 1,
+          "optimum": {
+            "min": 8,
+            "note": "EPA fraction matters for mood context."
+          },
+          "rationale": "DHA is a major structural fatty acid in brain cell membranes, and EPA has been the focus of mood research. The optimum note emphasises the EPA fraction because EPA-predominant omega-3 is the form most studied for mood, while DHA underpins the structural rationale.",
+          "subCategory": "Substrate Nutrients (Brain)",
+          "studySummary": "Evidence is Weak to Moderate and differs by outcome. For mood, meta-analyses of omega-3 supplementation in depression suggest a modest benefit, particularly with EPA-predominant formulations, which is why the EPA fraction is highlighted, though trial quality varies. For general cognition in healthy adults, supplementation trials have been largely neutral despite DHA's clear structural role. The Index is a credible omega-3 status marker for this cluster, with mood the better-supported link and cognitive optimisation in non-deficient people not established.",
+          "citation": {
+            "title": "Association of Red Blood Cell Omega-3 Fatty Acids With MRI Markers and Cognitive Function in Midlife",
+            "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000201296"
+          }
+        },
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 8
+          },
+          "rationale": "Omega-3 fatty acids contribute to skin barrier lipids and have anti-inflammatory effects, which is the basis for tracking the Index as a supporting skin marker. It is a Tier 2 appearance marker, providing context rather than a primary skin substrate.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence is Weak for an appearance-specific role. Mechanistic work supports omega-3 involvement in skin barrier function and inflammation, and small studies suggest possible benefit in inflammatory skin conditions, but the data are limited and largely use supplementation rather than the Index. There is no robust evidence that raising the Omega-3 Index improves skin appearance in healthy people. It is a reasonable supporting marker of omega-3 status here, with the skin claims kept appropriately modest.",
+          "citation": {
+            "title": "Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies",
+            "url": "https://doi.org/10.1038/s41467-021-22370-2"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "The Omega-3 Index is the combined percentage of EPA and DHA, the two long-chain marine omega-3 fatty acids, in red blood cell membranes. Because red cells turn over slowly, it reflects omega-3 status over the preceding months rather than the last meal.",
+      "plausibilityMax": 100
+    },
+    {
+      "id": "dhea-s",
+      "name": "DHEA-S",
+      "fullName": "Dehydroepiandrosterone sulfate",
+      "category": "Hormones",
+      "units": {
+        "default": "umol/L",
+        "alternates": [
+          "ug/dL"
+        ]
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 2,
+          "optimum": {
+            "min": 2,
+            "max": 13,
+            "note": "Men 4-13. Women 2-9."
+          },
+          "rationale": "DHEA-S falls progressively with age, and lower levels have been studied as a marker of adrenal reserve and biological ageing. It is tracked as a supporting longevity marker reflecting adrenal androgen reserve rather than as a primary risk factor.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Weak. Some observational studies associate lower DHEA-S with higher mortality and frailty in older adults, but the association is inconsistent and heavily confounded by age and illness, since DHEA-S declines with both. Randomised trials of DHEA supplementation have not shown clear longevity or wellbeing benefits. The honest framing is that DHEA-S is partly an age and health marker rather than a lever, so it is a contextual longevity signal that should not be over-interpreted.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 2,
+            "max": 13,
+            "note": "Men 4-13. Women 2-9."
+          },
+          "rationale": "As an adrenal androgen reservoir, DHEA-S contributes to the pool from which active sex hormones can be made, which is the basis for tracking it as a supporting marker of hormonal balance relevant to energy and body composition.",
+          "subCategory": "Hormonal Balance",
+          "studySummary": "Evidence is Weak for DHEA-S and physical outcomes. While DHEA-S is a precursor in androgen metabolism, trials of DHEA supplementation have generally not produced meaningful gains in muscle mass, strength or physical function in healthy or older adults. The level reflects adrenal output and age more than trainable performance capacity. It is a reasonable supporting context marker for hormonal balance in this cluster, with no reliable evidence that it functions as a performance dial.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 2,
+            "max": 13,
+            "note": "Men 4-13. Women 2-9."
+          },
+          "rationale": "DHEA and DHEA-S act as neurosteroids, with effects on brain signalling, which is the rationale for tracking DHEA-S as a supporting marker of the neurosteroid pool relevant to mood and cognition.",
+          "subCategory": "Sex Hormones (Brain)",
+          "studySummary": "Evidence is Weak. DHEA has recognised neurosteroid activity in mechanistic studies, and some observational data link lower DHEA-S to low mood in older adults, but the findings are inconsistent. Randomised trials of DHEA for mood and cognition have produced mixed and mostly unconvincing results. As a supporting brain marker, DHEA-S should be read as weak context, with validated mood and cognitive measures providing the meaningful signal.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        },
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 2,
+            "max": 13,
+            "note": "Men 4-13. Women 2-9."
+          },
+          "rationale": "DHEA-S is an adrenal androgen, and the adrenal androgen contribution is relevant to androgen-driven skin features such as acne and to hirsutism. It is tracked in the appearance cluster as the adrenal component of the hyperandrogen picture.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Weak to Moderate. DHEA-S is used clinically to assess the adrenal androgen contribution when androgen-driven skin or hair features are investigated, and a clearly raised DHEA-S points to an adrenal androgen source. But within the normal range, DHEA-S correlates only loosely with acne or hirsutism severity, and ovarian androgens and insulin resistance are often more relevant. It is a legitimate input to the androgen picture, and the Tier 1 placement is somewhat generous given how modest the within-range appearance evidence is.",
+          "citation": {
+            "title": "Endogenous Sex Steroid Hormones, Sex Hormone-Binding Globulin, and Risk of All-Cause and Cause-Specific Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+            "url": "https://doi.org/10.1210/clinem/dgaf262"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "DHEA-S, dehydroepiandrosterone sulphate, is an androgen produced largely by the adrenal glands and the most abundant circulating steroid. It serves as a reservoir that tissues can convert into other sex hormones, and its level declines steadily with age.",
+      "plausibilityMax": 60
+    },
+    {
+      "id": "igf-1",
+      "name": "IGF-1",
+      "fullName": "Insulin-like growth factor 1",
+      "category": "Hormones",
+      "units": {
+        "default": "ng/mL",
+        "alternates": []
+      },
+      "clusters": {
+        "longevity": {
+          "tier": 1,
+          "optimum": {
+            "min": 120,
+            "max": 160
+          },
+          "rationale": "IGF-1 shows a U-shaped relationship with longevity. Very low levels are associated with frailty and poorer outcomes, while high levels are associated with greater cancer risk. The longevity optimum is framed as a mid-range zone for this reason, which is why it sits lower than the strength-oriented band used in the movement cluster.",
+          "subCategory": "Hormonal Axis",
+          "studySummary": "Evidence is Moderate. Prospective cohort studies and meta-analyses describe a U-shaped or J-shaped association between IGF-1 and mortality, with both extremes less favourable. On the high side, Mendelian randomization supports a causal link between higher IGF-1 and increased risk of several cancers, which strengthens the case for not aiming high. On the low side, the data are more observational and confounded by age and illness. The mid-range longevity target is a reasonable synthesis of this evidence, framed as risk-balancing rather than a precise threshold.",
+          "citation": {
+            "title": "Association between IGF-1 levels ranges and all-cause mortality: A meta-analysis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35048526/"
+          }
+        },
+        "physical": {
+          "tier": 2,
+          "optimum": {
+            "min": 150,
+            "max": 250
+          },
+          "rationale": "IGF-1 mediates much of growth hormone's anabolic signalling, supporting muscle and connective tissue. In this cluster the optimum uses an upper-mid age-percentile band because the focus is on the level associated with strength and tissue maintenance rather than the lower mortality-balanced zone.",
+          "subCategory": "Hormonal Balance",
+          "studySummary": "Evidence is Weak to Moderate for an IGF-1 strength target. IGF-1 has a clear mechanistic role in muscle and connective tissue anabolism, and lower levels track with age-related loss of muscle. But evidence that a higher IGF-1 within the normal range improves strength or body composition in healthy adults is limited, and IGF-1 reflects the growth hormone axis and nutrition more than trainable capacity. The upper-mid band is an expert-derived framing, and it should be read as context for the anabolic environment rather than a validated performance threshold.",
+          "citation": {
+            "title": "Association Among Serum Insulin-Like Growth Factor-1, Frailty, Muscle Mass, Bone Mineral Density, and Physical Performance Among Community-Dwelling Middle-Aged and Older Adults in Taiwan",
+            "url": "https://doi.org/10.1089/rej.2016.1882"
+          }
+        },
+        "mind": {
+          "tier": 2,
+          "optimum": {
+            "min": 120,
+            "max": 160
+          },
+          "rationale": "IGF-1 has been studied in relation to brain ageing and dementia risk, with both low and high levels implicated in different studies. It is tracked as a supporting brain marker using a mid-range framing consistent with the longevity cluster.",
+          "studySummary": "Evidence is Weak. Observational studies relating IGF-1 to cognitive decline and dementia are inconsistent, with some reporting risk at low levels, some at high levels, and some no clear association. There is no trial evidence that adjusting IGF-1 protects cognition. As a supporting Tier 2 marker, IGF-1 should be read as weak context for brain ageing, with the mid-range framing reflecting caution rather than a well-defined cognitive target.",
+          "citation": {
+            "title": "Association between IGF-1 levels ranges and all-cause mortality: A meta-analysis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35048526/"
+          }
+        },
+        "aesthetics": {
+          "tier": 3,
+          "optimum": {
+            "min": 150,
+            "max": 250,
+            "note": "No separate appearance target in the source."
+          },
+          "rationale": "IGF-1 signalling influences sebaceous gland activity and is mechanistically linked to acne. It appears in the appearance cluster as a Tier 3 contextual marker, reflecting that this link is mechanistic rather than a basis for an appearance-specific target.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Weak. IGF-1 has a recognised mechanistic role in stimulating sebum production, which is part of the biological story of acne, and acne tends to track with IGF-1 activity around puberty. But there is no appearance-specific IGF-1 target, the source material notes no separate appearance optimum, and IGF-1 is not used as a routine acne marker. As a Tier 3 marker it should be read as weak mechanistic context only, not as a meaningful skin signal.",
+          "citation": {
+            "title": "Association Among Serum Insulin-Like Growth Factor-1, Frailty, Muscle Mass, Bone Mineral Density, and Physical Performance Among Community-Dwelling Middle-Aged and Older Adults in Taiwan",
+            "url": "https://doi.org/10.1089/rej.2016.1882"
+          }
+        }
+      },
+      "panels": [
+        "extended-performance"
+      ],
+      "clusterTags": [
+        "longevity",
+        "physical",
+        "mind",
+        "aesthetics"
+      ],
+      "description": "IGF-1, insulin-like growth factor 1, is produced mainly by the liver under the influence of growth hormone and carries out many of growth hormone's anabolic and metabolic effects on tissues. Levels are highest in youth and decline with age.",
+      "plausibilityMax": 1000
+    },
+    {
+      "id": "free-androgen-index",
+      "name": "FAI",
+      "fullName": "Free androgen index",
+      "category": "Hormones",
+      "units": {
+        "default": "ratio",
+        "alternates": []
+      },
+      "clusters": {
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "max": 5
+          },
+          "rationale": "The free androgen index estimates bioavailable androgen, which is directly relevant to androgen-driven appearance features such as acne, hirsutism and scalp hair pattern. It is tracked as a Tier 1 input to the hyperandrogen picture in the appearance cluster.",
+          "subCategory": "Hormonal Substrate (Appearance)",
+          "studySummary": "Evidence is Moderate. The free androgen index is a recognised and widely used estimate of bioavailable androgen, and it features in clinical assessment of androgen excess and conditions such as polycystic ovary syndrome. It correlates with androgen-driven skin and hair features at the group level. Its limitations are that it is a calculated ratio rather than a direct measurement, it performs better in women than in men, and it inherits the assay variability of testosterone and SHBG. It is a legitimate Tier 1 screening input, best interpreted alongside the underlying hormone values.",
+          "citation": {
+            "title": "Society for Endocrinology Clinical Practice Guideline for the Evaluation of Androgen Excess in Women",
+            "url": "https://doi.org/10.1111/cen.15265"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "aesthetics"
+      ],
+      "description": "The free androgen index is a calculated ratio of total testosterone to SHBG, used as a simple estimate of how much androgen is biologically available. It is most often applied in women as a screening estimate for androgen excess.",
+      "plausibilityMax": 100
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "fullName": "Serum zinc",
+      "category": "Micronutrients",
+      "units": {
+        "default": "umol/L",
+        "alternates": [
+          "ug/dL"
+        ]
+      },
+      "clusters": {
+        "aesthetics": {
+          "tier": 2,
+          "optimum": {
+            "min": 11,
+            "max": 18
+          },
+          "rationale": "Zinc is involved in skin repair, wound healing and the regulation of inflammation and oil production, which is the basis for tracking it in the appearance cluster as a supporting marker for acne, hair and skin healing.",
+          "subCategory": "Skin",
+          "studySummary": "Evidence is Weak to Moderate. Zinc has a clear biological role in skin and wound healing, and meta-analyses of zinc in acne suggest a modest benefit, though smaller than standard acne treatments and with variable trial quality. Zinc deficiency causes recognised skin and hair changes. The main limitation is the test, since serum zinc is insensitive to moderate depletion and is lowered by inflammation independently of true status. It is a reasonable supporting skin marker, most informative when clearly low, and a normal value does not exclude a relevant shortfall.",
+          "citation": {
+            "title": "Serum zinc, selenium, and vitamin D levels in patients with acne vulgaris: A case–control study",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39051440/"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "aesthetics"
+      ],
+      "description": "Zinc is a trace mineral essential for skin integrity, immune function, wound healing and the activity of many enzymes. Serum zinc measures the small circulating fraction, which is a relatively insensitive guide to whole-body zinc status.",
+      "plausibilityMax": 100,
+      "referenceRange": {
+        "min": 10,
+        "max": 20,
+        "unit": "umol/L"
+      }
+    },
+    {
+      "id": "vitamin-c",
+      "name": "Vitamin C",
+      "fullName": "Vitamin C",
+      "category": "Micronutrients",
+      "units": {
+        "default": "umol/L",
+        "alternates": []
+      },
+      "clusters": {
+        "aesthetics": {
+          "tier": 1,
+          "optimum": {
+            "min": 50
+          },
+          "rationale": "Vitamin C is a required cofactor for the enzymes that cross-link and stabilise collagen, so it is tracked in the appearance cluster as a substrate marker for collagen and connective-tissue integrity, which underpin skin firmness and wound healing.",
+          "subCategory": "Connective Tissue / Collagen",
+          "studySummary": "Evidence is Moderate, stronger for biochemistry than for cosmetic outcomes. Vitamin C's role as an essential cofactor for collagen synthesis is firmly established, and severe deficiency, scurvy, causes a dramatic breakdown of connective tissue. Within the normal range, evidence that raising vitamin C visibly improves skin in people who are not deficient is limited and largely from topical rather than blood-level studies. The marker is a legitimate collagen-substrate signal, most meaningful for ensuring adequacy, with the cosmetic benefit of optimisation in replete people not well established.",
+          "citation": {
+            "title": "The Roles of Vitamin C in Skin Health",
+            "url": "https://doi.org/10.3390/nu9080866"
+          }
+        }
+      },
+      "panels": [],
+      "clusterTags": [
+        "aesthetics"
+      ],
+      "description": "Vitamin C is a water-soluble vitamin and antioxidant that the body cannot make or store in large amounts. It is an essential cofactor for the enzymes that build and stabilise collagen, the main structural protein of skin and connective tissue.",
+      "plausibilityMax": 300
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "panels": [
+    {
+      "id": "essentials",
+      "name": "Essentials",
+      "markerIds": [
+        "hba1c",
+        "hs-crp",
+        "alt",
+        "creatinine",
+        "vitamin-d",
+        "tsh",
+        "free-t4",
+        "ferritin",
+        "haemoglobin",
+        "vitamin-b12"
+      ]
+    },
+    {
+      "id": "extended-performance",
+      "name": "Extended performance",
+      "markerIds": [
+        "apob",
+        "lpa",
+        "hba1c",
+        "fasting-insulin",
+        "homa-ir",
+        "hs-crp",
+        "alt",
+        "ast",
+        "platelets",
+        "fib-4",
+        "creatinine",
+        "egfr-cys",
+        "urine-acr",
+        "vitamin-d",
+        "tsh",
+        "free-t4",
+        "ferritin",
+        "tsat",
+        "haemoglobin",
+        "total-testosterone-men",
+        "free-testosterone-men",
+        "shbg",
+        "morning-cortisol",
+        "ck",
+        "igf-1",
+        "active-b12",
+        "dhea-s"
+      ]
+    },
+    {
+      "id": "routine-basic",
+      "name": "Routine basic",
+      "markerIds": [
+        "hba1c",
+        "alt",
+        "ast",
+        "platelets",
+        "creatinine",
+        "urine-acr",
+        "tsh",
+        "ferritin",
+        "haemoglobin",
+        "vitamin-b12"
+      ]
+    }
+  ]
+}
