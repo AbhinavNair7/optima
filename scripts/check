@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Project gate. CHECK_SCOPE=push runs the fast checks. CI and local runs add the production build.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+npm run lint
+npx tsc --noEmit
+npm test
+
+if [ "${CHECK_SCOPE:-full}" != "push" ]; then
+  # Placeholder public values so the build runs without a real Supabase project.
+  export NEXT_PUBLIC_SUPABASE_URL="${NEXT_PUBLIC_SUPABASE_URL:-https://placeholder.supabase.co}"
+  export NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY="${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:-placeholder-key}"
+  npm run build
+fi
