@@ -4,6 +4,13 @@ Key product and technical decisions with rationale. Append new entries as decisi
 
 ---
 
+## Nov 2026 — App renamed to Optima
+
+**Decision:** The product is called "Optima" everywhere. Supersedes the May 2026 naming entry below.
+**Reason:** Laive Health is reserved for a separate product. Optima was this app's original name.
+
+---
+
 ## May 2026 — App name
 
 **Decision:** App name confirmed as "Laive Health". Short form "Laive" used in logos and headers (site-header, site-footer). Full form "Laive Health" used in page titles, body copy, metadata, and legal pages.

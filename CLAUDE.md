@@ -2,7 +2,7 @@
 
 ## Project
 
-**Laive Health** (app name confirmed 2026-05-26; short form "Laive" used in logos and headers). Bloodwork interpretation platform. Manual-entry results scored across 4 clusters. Information tool, not a medical service. Shipped scope in `/docs/V1-ARCHIVE.md`.
+**Optima** (app name confirmed 2026-05-26; short form "Optima" used in logos and headers). Bloodwork interpretation platform. Manual-entry results scored across 4 clusters. Information tool, not a medical service. Shipped scope in `/docs/V1-ARCHIVE.md`.
 
 **Current state:** v1 shipped, post-v1 expansion in flight (multi-test trends, edit/delete, methodology page, /clinics partnership funnel, security headers, analytics).
 

@@ -12,19 +12,19 @@ import {
 } from "@/lib/seo/structured-data";
 
 const FAQ_DESCRIPTION =
-  "Answers to common questions about Laive Health. What it is, how scoring works, what the four clusters cover, which biomarkers are tracked, and how your data is protected.";
+  "Answers to common questions about Optima. What it is, how scoring works, what the four clusters cover, which biomarkers are tracked, and how your data is protected.";
 
 export const metadata: Metadata = {
-  title: "FAQ — Common questions about Laive Health",
+  title: "FAQ — Common questions about Optima",
   description: FAQ_DESCRIPTION,
   alternates: { canonical: "/faq" },
   openGraph: {
     url: "/faq",
-    title: "FAQ — Common questions about Laive Health",
+    title: "FAQ — Common questions about Optima",
     description: FAQ_DESCRIPTION,
   },
   twitter: {
-    title: "FAQ — Common questions about Laive Health",
+    title: "FAQ — Common questions about Optima",
     description: FAQ_DESCRIPTION,
   },
 };
@@ -37,7 +37,7 @@ export default function FaqPage() {
         data={[
           medicalWebPageSchema({
             path: "/faq",
-            title: "FAQ — Common questions about Laive Health",
+            title: "FAQ — Common questions about Optima",
             description: FAQ_DESCRIPTION,
           }),
           faqSchema(HOME_FAQ),

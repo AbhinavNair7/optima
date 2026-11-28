@@ -31,7 +31,7 @@ export function ForClinics() {
               href="/clinics"
               className={cn(buttonVariants({ size: "lg" }))}
             >
-              Laive Health for Clinics
+              Optima for Clinics
             </Link>
             <p className="text-xs text-muted-foreground">
               Free during pilot. Hands-on onboarding.

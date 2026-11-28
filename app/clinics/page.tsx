@@ -65,7 +65,7 @@ const CAPABILITIES = [
 const STEPS = [
   {
     title: "You run the panel",
-    body: "Use whichever lab and panel you already trust. Laive Health is the interpretation layer, not a testing service.",
+    body: "Use whichever lab and panel you already trust. Optima is the interpretation layer, not a testing service.",
   },
   {
     title: "Results go in",
@@ -118,7 +118,7 @@ export default function ClinicsPage() {
         >
           <div className="max-w-3xl space-y-7">
             <p className="text-xs font-medium uppercase tracking-[0.18em] text-muted-foreground">
-              Laive Health for Clinics
+              Optima for Clinics
             </p>
             <h1
               id="clinics-hero-heading"
@@ -160,7 +160,7 @@ export default function ClinicsPage() {
               id="clinics-offer-heading"
               className="text-3xl font-semibold leading-tight tracking-[-0.02em] text-foreground md:text-4xl"
             >
-              What patients get from a Laive-enabled practice.
+              What patients get from a Optima-enabled practice.
             </h2>
           </div>
 
@@ -268,7 +268,7 @@ export default function ClinicsPage() {
               Open to a small group of partner clinics.
             </h2>
             <p className="mt-4 text-sm leading-6 text-muted-foreground">
-              Laive Health is in beta. Clinic features are being shaped with the
+              Optima is in beta. Clinic features are being shaped with the
               first practices to come on board.
             </p>
             <ul className="mt-6 space-y-3">

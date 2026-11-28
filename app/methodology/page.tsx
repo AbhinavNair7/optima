@@ -15,19 +15,19 @@ import {
 } from "@/lib/seo/structured-data";
 
 const METHODOLOGY_DESCRIPTION =
-  "How Laive Health scores bloodwork. Marker-level 0 to 100 scoring against evidence-based optimal ranges, three evidence tiers, cluster-weighted averages, and confidence labels.";
+  "How Optima scores bloodwork. Marker-level 0 to 100 scoring against evidence-based optimal ranges, three evidence tiers, cluster-weighted averages, and confidence labels.";
 
 export const metadata: Metadata = {
-  title: "Methodology — How Laive Health scores your bloodwork",
+  title: "Methodology — How Optima scores your bloodwork",
   description: METHODOLOGY_DESCRIPTION,
   alternates: { canonical: "/methodology" },
   openGraph: {
     url: "/methodology",
-    title: "Methodology — How Laive Health scores your bloodwork",
+    title: "Methodology — How Optima scores your bloodwork",
     description: METHODOLOGY_DESCRIPTION,
   },
   twitter: {
-    title: "Methodology — How Laive Health scores your bloodwork",
+    title: "Methodology — How Optima scores your bloodwork",
     description: METHODOLOGY_DESCRIPTION,
   },
 };
@@ -84,11 +84,11 @@ export default function MethodologyPage() {
         data={[
           medicalWebPageSchema({
             path: "/methodology",
-            title: "Methodology — How Laive Health scores your bloodwork",
+            title: "Methodology — How Optima scores your bloodwork",
             description: METHODOLOGY_DESCRIPTION,
           }),
           howToSchema({
-            name: "How Laive Health scores a blood test",
+            name: "How Optima scores a blood test",
             description:
               "Each marker scored from 0 to 100 against an optimal range, then averaged across a cluster with tier-weighted evidence.",
             steps: [
@@ -123,7 +123,7 @@ export default function MethodologyPage() {
             Methodology
           </h1>
           <p className="text-base leading-7 text-muted-foreground">
-            Laive Health turns lab values into a score from 0 to 100. This page
+            Optima turns lab values into a score from 0 to 100. This page
             explains how the score is built, what the evidence tiers mean, and
             where the limits of blood testing apply. Read it before you read
             your results.
@@ -135,7 +135,7 @@ export default function MethodologyPage() {
             Intro
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health is an information tool for interpreting bloodwork. You
+            Optima is an information tool for interpreting bloodwork. You
             enter lab values by hand. The app compares each value against a
             goal-specific optimum and returns a score.
           </p>
@@ -289,10 +289,10 @@ export default function MethodologyPage() {
 
         <section className="space-y-3">
           <h2 className="text-xl font-semibold tracking-tight text-foreground">
-            Lab Reference Ranges Versus Laive Health
+            Lab Reference Ranges Versus Optima
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Where a lab reference range is available, Laive Health shows it
+            Where a lab reference range is available, Optima shows it
             alongside the optimum. These two numbers answer different questions.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
@@ -312,7 +312,7 @@ export default function MethodologyPage() {
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
             Some markers need a unit conversion before scoring. This applies to{" "}
-            {convertedMarkers.join(", ")}. Laive Health handles the conversion. Enter
+            {convertedMarkers.join(", ")}. Optima handles the conversion. Enter
             values in the units shown on your lab report.
           </p>
         </section>
@@ -335,7 +335,7 @@ export default function MethodologyPage() {
             and appearance than most blood markers.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            Where blood is a weak substrate, Laive Health signposts the better
+            Where blood is a weak substrate, Optima signposts the better
             predictors. Read a Move Freely or Look Better score as one input
             among several, not as the headline.
           </p>

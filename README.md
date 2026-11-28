@@ -1,4 +1,4 @@
-# Laive Health
+# Optima
 
 **A goal-aware bloodwork interpretation engine.** Enter lab results once and see them scored against evidence-cited optimal ranges, rolled up into four outcomes: Live Longer, Move Freely, Think Sharper, Look Better. Save multiple tests and watch the trends.
 

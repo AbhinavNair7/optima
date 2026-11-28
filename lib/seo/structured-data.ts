@@ -15,7 +15,7 @@ export function organizationSchema(): JsonLd {
     "@type": "Organization",
     "@id": `${SITE_URL}/#organization`,
     name: ORG_LEGAL_NAME,
-    alternateName: "Laive",
+    alternateName: "Optima",
     url: SITE_URL,
     logo: ORG_LOGO,
     description: SITE_DESCRIPTION,

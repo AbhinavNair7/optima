@@ -7,9 +7,9 @@ import { SupportEmailLink } from "@/components/support-email-link";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Laive Health collects, stores, and protects your account and blood test data under UK GDPR. No advertising, no data sales, special category protection.",
+    "How Optima collects, stores, and protects your account and blood test data under UK GDPR. No advertising, no data sales, special category protection.",
   alternates: { canonical: "/privacy" },
-  openGraph: { url: "/privacy", title: "Privacy Policy — Laive Health" },
+  openGraph: { url: "/privacy", title: "Privacy Policy — Optima" },
 };
 
 const collectedData = [
@@ -64,10 +64,10 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-base leading-7 text-muted-foreground">
-            This policy explains what Laive Health does with your data. Laive
+            This policy explains what Optima does with your data. Optima
             Health stores your email address, the dates of your blood tests, and
             the marker values you enter. Blood test data is sensitive, so the
-            law treats it with extra protection and so does Laive Health.
+            law treats it with extra protection and so does Optima.
           </p>
         </header>
 
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
             1. Who We Are
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health is currently in beta. Formal legal entity, registered
+            Optima is currently in beta. Formal legal entity, registered
             address, and ICO registration details will be added before wider
             distribution.
           </p>
@@ -101,7 +101,7 @@ export default function PrivacyPage() {
             level of protection in law.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health does not collect {notCollectedData.join(", ")} in this
+            Optima does not collect {notCollectedData.join(", ")} in this
             version of the product.
           </p>
         </section>
@@ -111,17 +111,17 @@ export default function PrivacyPage() {
             3. How We Use Your Data
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health uses your email to authenticate you and your blood
+            Optima uses your email to authenticate you and your blood
             test data to generate scores and context. The legal basis is
             performance of a contract with you.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health uses technical and usage data to maintain, debug, and
+            Optima uses technical and usage data to maintain, debug, and
             protect the service. The legal basis is legitimate interest in a
             secure and functioning product.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            Because your blood test data is special category data, Laive Health
+            Because your blood test data is special category data, Optima
             also
             relies on your explicit consent. You can withdraw this consent by
             deleting your data or asking for it to be deleted.
@@ -138,7 +138,7 @@ export default function PrivacyPage() {
             ))}
           </ul>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health does not sell your data and does not share it for
+            Optima does not sell your data and does not share it for
             advertising.
           </p>
         </section>
@@ -148,7 +148,7 @@ export default function PrivacyPage() {
             5. How Long We Keep Your Data
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health keeps your account and health data for as long as your
+            Optima keeps your account and health data for as long as your
             account is active.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
@@ -176,7 +176,7 @@ export default function PrivacyPage() {
             does not track you across other sites.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health does not use advertising or cross-site tracking cookies.
+            Optima does not use advertising or cross-site tracking cookies.
           </p>
         </section>
 
@@ -225,7 +225,7 @@ export default function PrivacyPage() {
             9. Under-18s
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health is not intended for anyone under 18. Do not create an
+            Optima is not intended for anyone under 18. Do not create an
             account or enter data if you are under 18. If an account belongs to
             a person under 18, it will be deleted.
           </p>
@@ -236,7 +236,7 @@ export default function PrivacyPage() {
             10. Complaints
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            If you have a concern about how Laive Health handles your data,
+            If you have a concern about how Optima handles your data,
             email <SupportEmailLink />. You also have the right to complain to
             the Information Commissioner&apos;s Office, the UK regulator for
             data protection, at ico.org.uk.

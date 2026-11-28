@@ -15,7 +15,7 @@ import { SiteHeader } from "@/components/site-header";
 export const metadata: Metadata = {
   title: "Sign in",
   description:
-    "Sign in to Laive Health with a one-time email code. Free during beta.",
+    "Sign in to Optima with a one-time email code. Free during beta.",
   alternates: { canonical: "/login" },
   robots: { index: false, follow: true },
 };

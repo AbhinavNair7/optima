@@ -1,6 +1,6 @@
 # RUN
 
-How to run Laive Health locally.
+How to run Optima locally.
 
 
 ---
