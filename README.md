@@ -2,6 +2,8 @@
 
 **A goal-aware bloodwork interpretation engine.** Enter lab results once and see them scored against evidence-cited optimal ranges, rolled up into four outcomes: Live Longer, Move Freely, Think Sharper, Look Better. Save multiple tests and watch the trends.
 
+**Live demo:** https://optima-project.vercel.app
+
 > Portfolio snapshot of a production-grade full-stack app. It is an information tool, not a medical service or device, and nothing in it is medical advice. Do not use it to make health decisions.
 
 ![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178c6) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Tests](https://img.shields.io/badge/tests-39%20passing-brightgreen)
