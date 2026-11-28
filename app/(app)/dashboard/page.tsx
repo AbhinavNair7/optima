@@ -125,7 +125,7 @@ export default async function DashboardPage() {
                   Add your first test
                 </h2>
                 <p className="text-sm leading-6 text-muted-foreground">
-                  Enter your marker values. Laive scores each one against its
+                  Enter your marker values. Optima scores each one against its
                   optimal range, not just the normal range, and rolls them into
                   these four outcomes. Past tests and trends appear here.
                 </p>

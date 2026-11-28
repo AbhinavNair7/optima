@@ -23,13 +23,13 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Laive Health — Bloodwork scored against an optimal range",
+    absolute: "Optima — Bloodwork scored against an optimal range",
   },
   description: SITE_DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
     url: "/",
-    title: "Laive Health — Bloodwork scored against an optimal range",
+    title: "Optima — Bloodwork scored against an optimal range",
     description: SITE_DESCRIPTION_SHORT,
   },
 };
@@ -43,7 +43,7 @@ export default function LandingPage() {
           medicalWebPageSchema({
             path: "/",
             title:
-              "Laive Health — Bloodwork scored against an optimal range",
+              "Optima — Bloodwork scored against an optimal range",
             description: SITE_DESCRIPTION,
           }),
           softwareApplicationSchema(),

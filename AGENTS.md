@@ -1,6 +1,6 @@
-# AGENTS.md — Laive Health
+# AGENTS.md — Optima
 
-App name: **Laive Health** (confirmed 2026-05-26; short form "Laive" used in logos and headers).
+App name: **Optima** (confirmed 2026-05-26; short form "Optima" used in logos and headers).
 
 Read this before writing any code. `CLAUDE.md` is the long-form companion — same rules, same stack — read both if you have time.
 

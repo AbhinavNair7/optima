@@ -33,8 +33,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Laive Health — Bloodwork scored against an optimal range",
-    template: "%s — Laive Health",
+    default: "Optima — Bloodwork scored against an optimal range",
+    template: "%s — Optima",
   },
   description: SITE_DESCRIPTION_SHORT,
   applicationName: SITE_NAME,
@@ -62,20 +62,20 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Laive Health — Bloodwork scored against an optimal range",
+    title: "Optima — Bloodwork scored against an optimal range",
     description: SITE_DESCRIPTION_SHORT,
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Laive Health — bloodwork scored against an optimal range.",
+        alt: "Optima — bloodwork scored against an optimal range.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Laive Health — Bloodwork scored against an optimal range",
+    title: "Optima — Bloodwork scored against an optimal range",
     description: SITE_DESCRIPTION_SHORT,
     images: ["/opengraph-image"],
   },

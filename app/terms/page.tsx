@@ -8,9 +8,9 @@ import { DISCLAIMER_INFO_TOOL } from "@/lib/disclaimers";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms governing your use of Laive Health. Eligibility, acceptable use, account responsibilities, intellectual property, and limitation of liability.",
+    "Terms governing your use of Optima. Eligibility, acceptable use, account responsibilities, intellectual property, and limitation of liability.",
   alternates: { canonical: "/terms" },
-  openGraph: { url: "/terms", title: "Terms of Service — Laive Health" },
+  openGraph: { url: "/terms", title: "Terms of Service — Optima" },
 };
 
 const acceptableUse = [
@@ -34,7 +34,7 @@ export default function TermsPage() {
             Terms of Service
           </h1>
           <p className="text-base leading-7 text-muted-foreground">
-            These terms are the agreement between you and Laive Health. Laive
+            These terms are the agreement between you and Optima. Optima
             Health is an information tool. You must be 18 or over to use it.
             You are responsible for the values you enter and for keeping your
             account secure.
@@ -46,7 +46,7 @@ export default function TermsPage() {
             1. Acceptance Of These Terms
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            By creating an account or using Laive Health, you agree to these
+            By creating an account or using Optima, you agree to these
             terms. If you do not agree, do not use the service.
           </p>
         </section>
@@ -56,8 +56,8 @@ export default function TermsPage() {
             2. Eligibility
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            You must be 18 or over to use Laive Health. By using the service
-            you confirm that you are 18 or over. Laive Health is not intended
+            You must be 18 or over to use Optima. By using the service
+            you confirm that you are 18 or over. Optima is not intended
             for anyone under 18.
           </p>
         </section>
@@ -76,7 +76,7 @@ export default function TermsPage() {
             4. Acceptable Use
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            You agree to use Laive Health only for its intended purpose and only
+            You agree to use Optima only for its intended purpose and only
             for your own data. You agree not to:
           </p>
           <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-muted-foreground">
@@ -85,7 +85,7 @@ export default function TermsPage() {
             ))}
           </ul>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health applies a limit of 20 tests per user per day. This limit
+            Optima applies a limit of 20 tests per user per day. This limit
             supports fair and secure use.
           </p>
         </section>
@@ -101,7 +101,7 @@ export default function TermsPage() {
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
             You are responsible for the accuracy of the values you enter.
-            Laive Health scores the data you provide. Inaccurate entries produce
+            Optima scores the data you provide. Inaccurate entries produce
             inaccurate scores.
           </p>
         </section>
@@ -111,7 +111,7 @@ export default function TermsPage() {
             6. Subscriptions And Billing
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health is free to use during the beta. Paid subscriptions are
+            Optima is free to use during the beta. Paid subscriptions are
             planned, but payments are not part of this version of the product.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
@@ -125,12 +125,12 @@ export default function TermsPage() {
             7. Intellectual Property
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health, including its software, design, scoring methodology,
-            content, and branding, is owned by the Laive Health project owner
+            Optima, including its software, design, scoring methodology,
+            content, and branding, is owned by the Optima project owner
             or its licensors. These terms do not transfer any ownership to you.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            You may use Laive Health for your own personal use. You may not copy,
+            You may use Optima for your own personal use. You may not copy,
             resell, or redistribute any part of the service.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
@@ -145,13 +145,13 @@ export default function TermsPage() {
             8. Limitation Of Liability
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            Laive Health is provided on an &quot;as is&quot; and &quot;as
-            available&quot; basis. To the extent permitted by law, the Laive
+            Optima is provided on an &quot;as is&quot; and &quot;as
+            available&quot; basis. To the extent permitted by law, the Optima
             Health project owner does not warrant that the service will be
             uninterrupted, error-free, or suitable for any particular purpose.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            To the fullest extent permitted by law, the Laive Health project owner is
+            To the fullest extent permitted by law, the Optima project owner is
             not liable for any decision you make based on the service, or for
             any loss arising from your use of it.
           </p>
@@ -167,7 +167,7 @@ export default function TermsPage() {
             9. Termination
           </h2>
           <p className="text-sm leading-6 text-muted-foreground">
-            You may stop using Laive Health at any time. Account deletion is
+            You may stop using Optima at any time. Account deletion is
             planned, and until it is live you can email <SupportEmailLink /> to
             request account deletion.
           </p>
@@ -189,7 +189,7 @@ export default function TermsPage() {
           <p className="text-sm leading-6 text-muted-foreground">
             These terms may be updated as the product develops, for example when
             paid subscriptions launch. The date at the top of this page shows
-            when they were last updated. Continued use of Laive Health after a
+            when they were last updated. Continued use of Optima after a
             change means you accept the updated terms.
           </p>
         </section>

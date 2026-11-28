@@ -228,9 +228,9 @@
 
   /* Mount-in fade for rings, charts, etc. */
   [data-animate-on-mount] {
-    animation: laive-mount-in 400ms ease-out both;
+    animation: optima-mount-in 400ms ease-out both;
   }
-  @keyframes laive-mount-in {
+  @keyframes optima-mount-in {
     from { opacity: 0; }
     to   { opacity: 1; }
   }
@@ -242,10 +242,10 @@
 
   /* Server-rendered ring: animates from circumference (closed) to target on mount */
   .ring-draw {
-    animation: laive-ring-draw 700ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+    animation: optima-ring-draw 700ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
     animation-delay: var(--ring-delay, 0ms);
   }
-  @keyframes laive-ring-draw {
+  @keyframes optima-ring-draw {
     from { stroke-dashoffset: var(--ring-circumference); }
     to   { stroke-dashoffset: var(--ring-offset); }
   }

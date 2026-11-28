@@ -58,7 +58,7 @@ export function SiteFooter() {
                 aria-hidden="true"
                 className="inline-block size-1.5 rounded-full bg-primary"
               />
-              Laive
+              Optima
             </Link>
             <p className="max-w-sm text-sm leading-6 text-muted-foreground">
               Bloodwork scored against an optimal range, grouped into four
@@ -74,7 +74,7 @@ export function SiteFooter() {
             Information tool, not medical advice. Does not diagnose, treat, or
             replace clinical care.
           </p>
-          <p className="tabular-nums">© {year} Laive Health</p>
+          <p className="tabular-nums">© {year} Optima</p>
         </div>
       </div>
     </footer>

@@ -36,7 +36,7 @@ export function SiteHeader({ variant, email, tallyUrl }: SiteHeaderProps) {
             aria-hidden="true"
             className="inline-block size-1.5 rounded-full bg-primary"
           />
-          Laive
+          Optima
         </Link>
 
         {variant === "public" ? (

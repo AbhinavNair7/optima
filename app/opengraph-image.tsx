@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Laive Health — bloodwork scored against an optimal range.";
+export const alt = "Optima — bloodwork scored against an optimal range.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -40,7 +40,7 @@ export default function OpengraphImage() {
               background: "#0a0a0a",
             }}
           />
-          Laive Health
+          Optima
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>

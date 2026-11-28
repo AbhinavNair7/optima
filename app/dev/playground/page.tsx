@@ -153,7 +153,7 @@ export default function DevPlaygroundPage() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card/90 backdrop-blur">
         <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-4">
-          <p className="text-sm font-semibold">Laive Health</p>
+          <p className="text-sm font-semibold">Optima</p>
           <Badge variant="outline">Dev playground</Badge>
         </div>
       </header>

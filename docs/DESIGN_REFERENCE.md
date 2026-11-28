@@ -1,4 +1,4 @@
-# Design Reference — Laive Health
+# Design Reference — Optima
 
 Attach this at the start of any design or frontend session for full context.
 
@@ -115,7 +115,7 @@ Left-aligned, `max-w-2xl space-y-3`. Closing CTA is the only centered heading.
 - Accent gold (`--accent`) is reserved — no decorative use on the landing.
 
 **Site chrome**
-- `SiteHeader` is a client component with scroll-aware border (`data-scrolled="true"` triggers `border-b border-border/60 bg-background/85 backdrop-blur`; default is transparent border + lighter backdrop). Brand mark is a 1.5px primary dot + "Laive" wordmark.
+- `SiteHeader` is a client component with scroll-aware border (`data-scrolled="true"` triggers `border-b border-border/60 bg-background/85 backdrop-blur`; default is transparent border + lighter backdrop). Brand mark is a 1.5px primary dot + "Optima" wordmark.
 - `SiteFooter` is a 3-column grid (Brand+tagline / Product / Company) with a bottom bar carrying the disclaimer and copyright. Sits on `bg-[var(--surface-sunken)]/40`.
 
 **Demo data for landing visuals**
