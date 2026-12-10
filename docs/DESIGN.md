@@ -2,9 +2,56 @@
 
 ## Brand direction
 
-Calm, premium, clinical-but-modern. Target audience is affluent 30 to 50 self-payers who order private bloodwork. The product should feel closer to a premium consumer-health app than to a public-sector portal. Not gamified, not bro-science, not flashy.
+Calm, premium, clinical-but-modern. Target audience is affluent 30 to 50 self-payers (Thriva, Function Health crowd). The product should feel closer to Function Health or InsideTracker than to an NHS portal. Not gamified, not bro-science, not flashy.
 
-Reference aesthetic. Calm premium health dashboards: tight type, quiet surfaces, colour only where it carries meaning.
+Reference aesthetic. Function Health, Levels, Whoop dashboard, Levels Glucose, Eight Sleep app.
+
+## Landing page story (Dec 2026)
+
+The landing page is the reading of one blood test. Palette, type and components below are unchanged. The story adds one pinned scroll sequence and removes the fade-up on every section.
+
+### Brief
+
+- **Audience.** Self-paying 30 to 50 year olds with a recent panel from Thriva, Medichecks or the NHS. Most were told "all normal". They suspect that is not the whole answer.
+- **Job.** Start reading their own bloodwork (`/login`).
+- **Mechanism.** A lab report of values and reference ranges becomes four goal scores against optimal ranges, and the scores move when you retest.
+- **Claim.** "See where your bloodwork should be, not just where it is." (kept, it already states the mechanism)
+- **Proof.** A realistic report scored by the real engine on the page. Values in `lib/landing/story-data.ts` sit inside the lab ranges in `markers.json`. Flags and ring scores come from `lib/engine/score.ts`. A test fails if the story stops being true. Labelled illustrative.
+- **Metaphor.** The lab report itself, annotated. Runners-up: a tube rack sorting samples into four racks (too literal, no link to optimal ranges); a range bar where the green optimal band narrows inside the grey lab band (true, but one marker cannot show four goals; it stays in the product drill-down).
+
+### Plan
+
+- **Point of view.** Calm and exact, like reading your results beside a good doctor who has time.
+- **Bold move.** The report is the hero picture, and it gets read in front of you. Rows are flagged, each row sends a dot to every goal it feeds, the rings fill, then the retest changes the values and the rings move. Nothing else on the page moves on its own.
+- **Type.** Inter as now. Display at medium weight (the site's existing heading weight, one step lighter than before) with tight tracking. Inside the sheet only two sizes, 14px for names and values, 12px for labels, units and flags. The report's values use the existing mono stack (`--font-app-mono`), as a printout would.
+- **Palette.** Existing tokens only. Canvas `--background`, sheet `--card`, ink `--foreground`, muted ink `--muted-foreground`, line `--border`. Flags use the status tokens exactly as the product does (`--status-suboptimal-*`, `--status-over-*`). Rings and dots use the cluster tokens. Status colours never touch the rings.
+- **Imagery.** The product's own artefacts. A results sheet and the four cluster rings. No illustrations or photos.
+- **Layout.** Pinned stage on desktop, sentence column left (5 of 11), report right (6 of 11). The static story (phones, short screens, reduced motion, no JavaScript) is one centred column, max 42rem, with each sentence beside its picture. Hero, steps 1 and 2, the report with a goal key, steps 3 and 4, then the retest rings. Section order follows the story. Report story (hero, report, gap, goals, change), then the existing proof sections (trust strip, product tour, why different, who it is for), clinics, methodology, FAQ, closing line.
+- **Closing line.** "Bring your last blood test." pays off the opening picture.
+
+### Motion
+
+Budget level 3, one scroll story. Everything else is level 1 (hover and focus only). Value versus effort: the mechanism is a process (read, compare, group, retest) that one still picture cannot show, and the landing page is a rare visit.
+
+| Moment | What it shows | Technique | Trigger | Fallback |
+|---|---|---|---|---|
+| Report at rest | The input is the report you already have | Product as hero | Load (static) | Same |
+| Sentence swap | One sentence per screen, always matching the picture | Crossfade with a 10px rise, 250ms | Progress crosses 8, 20, 38 and 70% | All five shown in order |
+| Flags | Normal is not optimal. Five in-range rows are off target | Highlighter swipe in status colours | Scroll 20 to 32% | Flags drawn |
+| Goals arrive | The four goals are a separate reading of the same report | Sheet lifts and scales (never under 88%), Goals column of pips fades in, rings rise 16px | Scroll 38 to 46% | Pips, key and rings shown |
+| Dots to rings | Each marker feeds every goal it affects (from `markers.json`) | Gather, staggered by row | Scroll 44 to 66% | Rings shown with scores |
+| Rings fill | Goal score is built from those markers | Draw-on stroke plus settled number | As each ring's dots land | Final arcs |
+| Retest | Values change, two flags clear and three stay, rings move. Cause and effect | Crossfade values, a tick at the first score, delta | Scroll 74 to 88% | Static step shows retest rings with the tick and delta |
+
+- **Gate.** The `story-pinned` variant in `globals.css` needs `(min-width: 1024px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)` and `data-story` on `<html>`. 640px keeps common laptops in (a 1280×832 MacBook Air leaves about 700px of page). Below 820px tall the `story-short` variant tightens report rows and stage padding, and the rings sit 24px under the sheet instead of 40px, so the report and rings fit at full size. A tiny inline script (`lib/landing/story-gate.ts`) sets it before the story paints, so there is no layout swap. The scene marks it `live` when it starts. If it is still not live 4s after load (script bundle failed), the script removes it, so nobody scrolls past a frozen stage. Without JavaScript the attribute never appears. Outside the gate the server HTML shows the static story, with nothing hidden at load.
+- **Length.** The section is 520vh, about one viewport per chapter, against the usual 220 to 260vh. Five chapters at the usual length would flick past faster than one sentence can be read.
+- **Driver.** Plain `requestAnimationFrame` over one progress number, lightly smoothed. No scroll-jacking, no snapping, no new library. The scene is `render(progress)`, so any frame can be seeked in tests (`window.optimaStory.jump(p)`).
+- **Easing.** Ease-out cubic for arrivals. UI transitions stay 150 to 250ms.
+
+### References
+
+- DeepLabel (`references/INDEX.md`). Taken: pinned stage with a step list, the page performs the method, mono labels as an annotation layer. Left: its story, layer stack and imagery.
+- Coffee AI. Taken: every moving part maps to a word in the sentence beside it, restraint elsewhere. Left: its notebook drawing and structure.
 
 ## Palette
 

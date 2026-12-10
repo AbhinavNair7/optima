@@ -8,7 +8,7 @@ Single reference document. Combines product brief, sub-category taxonomy, predic
 
 Goal-stratified health optimization platform for adults 30–50 who self-pay for bloodwork 1–2x/year.
 
-Software product, not medical service. An **interpretation layer** above existing user data (lab results from any provider, wearables, DEXA, genetics).
+Software product, not medical service. An **interpretation layer** above existing user data (Thriva, Medichecks, Function Health, NHS, wearables, DEXA, genetics).
 
 No personalised clinical advice. No POM recommendations. No diagnostic language. Information tool with disclaimers throughout.
 
@@ -25,7 +25,7 @@ Product display names and internal code IDs are separate. All clinical sections 
 
 ### Core philosophy
 
-1. Goal-specific optima, not generic reference ranges. Ferritin of 32 ng/mL is "normal" by standard lab ranges but suboptimal for endurance, hair, cognition.
+1. Goal-specific optima, not generic reference ranges. Ferritin of 32 ng/mL is "normal" by NHS but suboptimal for endurance, hair, cognition.
 2. Tier system (Essential / Supporting / Context). No spurious "% importance" claims.
 3. Honesty about uncertainty. Weak or contested = say so.
 4. Citations mandatory for every optimum.
@@ -686,7 +686,7 @@ Step 4 must dominate with non-blood predictors in these areas.
 | Body composition | DEXA / BIA; waist-to-height; visceral fat imaging |
 | Strength / lean mass | Grip strength; sit-to-stand; gait speed; DXA ALMI |
 | Cardiorespiratory fitness | VO₂max (CPET or wearable); RHR; HRV; lactate threshold; HR recovery |
-| Recovery | HRV (consumer wearables); sleep architecture; sRPE; PROMs (DALDA, RESTQ-Sport) |
+| Recovery | HRV (Whoop, Garmin, Oura); sleep architecture; sRPE; PROMs (DALDA, RESTQ-Sport) |
 | Mobility & joints | WOMAC, PROMIS; ROM; balance tests; MSK imaging |
 | Cognitive performance (objective) | Cambridge Brain Sciences; NIH Toolbox; Cogstate; MoCA |
 | Mood & emotional health | PHQ-9; GAD-7; MADRS; WHO-5; ecological momentary assessment |

@@ -1,5 +1,4 @@
-// Set NEXT_PUBLIC_SITE_URL to your deployed origin. Used for metadata, sitemap and structured data.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
+export const SITE_URL = "https://optima-project.vercel.app";
 export const SITE_NAME = "Optima";
 export const SITE_SHORT_NAME = "Optima";
 

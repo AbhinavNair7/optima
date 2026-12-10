@@ -56,7 +56,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -113,7 +113,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -192,9 +192,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity",
@@ -280,7 +280,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -350,7 +350,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "physical",
@@ -424,8 +424,8 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance"
+        "thriva-active",
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -467,9 +467,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity"
@@ -508,8 +508,8 @@
         }
       },
       "panels": [
-        "extended-performance",
-        "routine-basic"
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity"
@@ -548,8 +548,8 @@
         }
       },
       "panels": [
-        "extended-performance",
-        "routine-basic"
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity"
@@ -588,7 +588,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity"
@@ -625,9 +625,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity"
@@ -665,7 +665,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity"
@@ -705,8 +705,8 @@
         }
       },
       "panels": [
-        "extended-performance",
-        "routine-basic"
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity"
@@ -789,8 +789,8 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance"
+        "thriva-active",
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -878,9 +878,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity",
@@ -968,8 +968,8 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance"
+        "thriva-active",
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -1057,9 +1057,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "longevity",
@@ -1144,7 +1144,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -1202,9 +1202,9 @@
         }
       },
       "panels": [
-        "essentials",
-        "extended-performance",
-        "routine-basic"
+        "thriva-active",
+        "medichecks-ultimate",
+        "nhs-routine"
       ],
       "clusterTags": [
         "physical",
@@ -1289,7 +1289,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -1369,7 +1369,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -1457,7 +1457,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -1532,7 +1532,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "physical",
@@ -1573,7 +1573,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "physical"
@@ -1745,8 +1745,8 @@
         }
       },
       "panels": [
-        "essentials",
-        "routine-basic"
+        "thriva-active",
+        "nhs-routine"
       ],
       "clusterTags": [
         "physical",
@@ -1811,7 +1811,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "physical",
@@ -2034,7 +2034,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",
@@ -2113,7 +2113,7 @@
         }
       },
       "panels": [
-        "extended-performance"
+        "medichecks-ultimate"
       ],
       "clusterTags": [
         "longevity",

@@ -3,6 +3,7 @@
 Items here are **not blockers** for shipping. Loopholes, polish, extra tests, or manual checks worth revisiting later.
 
 Use `DECISIONS.md` for resolved product decisions.  
+Use `PROGRESS.md` for must-fix-before-launch items.
 
 ---
 

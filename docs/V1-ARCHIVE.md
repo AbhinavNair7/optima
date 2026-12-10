@@ -10,6 +10,7 @@ For v0 history see `docs/V0-ARCHIVE.md`.
 
 Premium manual-entry blood test interpretation. Users enter lab values, the app maps each marker against goal-specific optima across four clusters, and returns ClusterRings plus sub-category drill-downs with range bars, evidence, and NHS reference ranges.
 
+Live URL: **https://www.laivehealth.com**
 
 Completed: **2026-05-22** (9 build chunks)
 
@@ -62,7 +63,7 @@ Completed: **2026-05-22** (9 build chunks)
 | `/lib/utils/units.ts` | HbA1c, glucose, LDL, creatinine, bilirubin conversion |
 | `/lib/actions/tests.ts` | createTest with daily limit + plausibility validation |
 | `/data/markers.json` | 35 Tier-1 markers with v1 enrichment fields |
-| `/data/panels.json` | Essentials, Extended performance, Routine basic |
+| `/data/panels.json` | Thriva Active, Medichecks Ultimate, NHS Routine |
 
 New `markers.json` fields: `clusterTags`, `description`, `plausibilityMax`, `referenceRange`; per-cluster `subCategory`; per-evidence `studySummary`.
 
@@ -99,7 +100,7 @@ Cluster drill-down banner:
 
 ## Out of scope (v2 candidates)
 
-Trend view, edit/delete test, settings, onboarding, PDF upload, new markers, payments, full visual redesign to a premium consumer-health standard, public marketing site.
+Trend view, edit/delete test, settings, onboarding, PDF upload, new markers, payments, full visual redesign to Function Health bar, public marketing site.
 
 See `DECISIONS.md` v2 table and `docs/DEFERRED.md` for optional follow-ups.
 
@@ -112,6 +113,8 @@ See `DECISIONS.md` v2 table and `docs/DEFERRED.md` for optional follow-ups.
 - [ ] Vercel Analytics enabled
 - [ ] Supabase redirect URLs set for production domain
 - [x] App name confirmed ("Laive Health", short form "Laive")
+- [ ] Thriva Active preset reviewed (no current "Active" product on Thriva site)
+- [ ] Medichecks preset reviewed against live panel
 
 ---
 

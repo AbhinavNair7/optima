@@ -6,8 +6,8 @@ import { InquiryFormEmbed } from "@/components/clinics/inquiry-form-embed";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { buttonVariants } from "@/components/ui/button";
-import { DISCLAIMER_INFO_TOOL } from "@/lib/disclaimers";
 import { SUPPORT_EMAIL } from "@/lib/contact";
+import { DISCLAIMER_INFO_TOOL } from "@/lib/disclaimers";
 import {
   breadcrumbSchema,
   medicalWebPageSchema,
@@ -46,7 +46,7 @@ const CAPABILITIES = [
   },
   {
     title: "Cross-lab consolidation",
-    body: "Results from any lab panel, plus the work you order, all read into one view. Patients stop juggling PDFs.",
+    body: "Thriva, Medichecks, NHS panels, and the work you order all read into one view. Patients stop juggling PDFs.",
   },
   {
     title: "Four outcome clusters",

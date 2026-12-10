@@ -13,7 +13,7 @@ export function ClosingCta() {
         id="closing-heading"
         className="text-4xl font-semibold leading-[1.05] tracking-[-0.025em] text-foreground md:text-5xl"
       >
-        Read your bloodwork properly.
+        Bring your last blood test.
       </h2>
       <div className="mt-8 flex flex-col items-center gap-3">
         <Link
