@@ -3,11 +3,8 @@ import type { Metadata } from "next";
 import { ClosingCta } from "@/components/landing/closing-cta";
 import { FaqSection } from "@/components/landing/faq-section";
 import { ForClinics } from "@/components/landing/for-clinics";
-import { HowItWorksVisual } from "@/components/landing/how-it-works-visual";
-import { LandingHero } from "@/components/landing/landing-hero";
-import { ProblemStatement } from "@/components/landing/problem-statement";
 import { ProductTour } from "@/components/landing/product-tour";
-import { Reveal } from "@/components/landing/reveal";
+import { ReportStory } from "@/components/landing/report-story";
 import { TrustMethodology } from "@/components/landing/trust-methodology";
 import { TrustStrip } from "@/components/landing/trust-strip";
 import { WhoItsFor } from "@/components/landing/who-its-for";
@@ -51,35 +48,15 @@ export default function LandingPage() {
       />
       <SiteHeader variant="public" />
       <main className="flex-1">
-        <LandingHero />
+        <ReportStory />
         <TrustStrip />
-        <Reveal>
-          <ProblemStatement />
-        </Reveal>
-        <Reveal>
-          <HowItWorksVisual />
-        </Reveal>
-        <Reveal>
-          <ProductTour />
-        </Reveal>
-        <Reveal>
-          <WhyDifferent />
-        </Reveal>
-        <Reveal>
-          <WhoItsFor />
-        </Reveal>
-        <Reveal>
-          <ForClinics />
-        </Reveal>
-        <Reveal>
-          <TrustMethodology />
-        </Reveal>
-        <Reveal>
-          <FaqSection />
-        </Reveal>
-        <Reveal>
-          <ClosingCta />
-        </Reveal>
+        <ProductTour />
+        <WhyDifferent />
+        <WhoItsFor />
+        <ForClinics />
+        <TrustMethodology />
+        <FaqSection />
+        <ClosingCta />
       </main>
       <SiteFooter />
     </div>

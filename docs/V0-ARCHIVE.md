@@ -39,7 +39,7 @@ Live URL: **https://optima-blue-three.vercel.app**
 | File | Contents |
 |------|---------|
 | `/data/markers.json` | 35 Tier-1 markers. Each has id, name, fullName, category (lab grouping), units, clusters (tier + optimum + evidenceRef + rationale per cluster), panels. **No sub-category field.** |
-| `/data/panels.json` | 3 presets: Essentials, Extended performance, Routine basic. |
+| `/data/panels.json` | 3 presets: Thriva Active, Medichecks Ultimate, NHS Routine. |
 
 ## Database (Supabase — still valid for v1)
 
@@ -65,7 +65,7 @@ These are the things v0 does not do well. They form the basis for v1.
 4. **Reference range vs optimum** — The app shows optimum range only. Users expect to also see the lab reference range to understand context.
 5. **Rate-limiting UX** — Supabase `over_email_send_rate_limit` (429) currently surfaces as a generic "Magic link could not be sent" message. Needs a specific, actionable message.
 6. **Security hardening** — No input sanitisation beyond Zod, no explicit rate-limit handling in the app layer.
-7. **UI polish** — Visual quality is functional but not close to the design reference.
+7. **UI polish** — Visual quality is functional but not close to the design reference (Function Health, Levels).
 8. **No sub-category drill-down** — Cannot see "this marker is relevant to Hair in Look Better" in the UI.
 
 ---

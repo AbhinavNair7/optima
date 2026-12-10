@@ -97,8 +97,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // The landing story gate sets data-story on <html> before hydration (lib/landing/story-gate.ts).
   return (
-    <html lang="en-GB" className={`h-full bg-background antialiased ${inter.variable}`}>
+    <html
+      lang="en-GB"
+      className={`h-full bg-background antialiased ${inter.variable}`}
+      suppressHydrationWarning
+    >
       <body className="min-h-full flex flex-col font-sans">
         <JsonLd
           id="ld-organization"

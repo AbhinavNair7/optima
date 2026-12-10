@@ -1,8 +1,8 @@
 {
   "panels": [
     {
-      "id": "essentials",
-      "name": "Essentials",
+      "id": "thriva-active",
+      "name": "Thriva Active",
       "markerIds": [
         "hba1c",
         "hs-crp",
@@ -17,8 +17,8 @@
       ]
     },
     {
-      "id": "extended-performance",
-      "name": "Extended performance",
+      "id": "medichecks-ultimate",
+      "name": "Medichecks Ultimate Performance",
       "markerIds": [
         "apob",
         "lpa",
@@ -50,8 +50,8 @@
       ]
     },
     {
-      "id": "routine-basic",
-      "name": "Routine basic",
+      "id": "nhs-routine",
+      "name": "NHS routine",
       "markerIds": [
         "hba1c",
         "alt",

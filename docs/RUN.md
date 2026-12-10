@@ -2,6 +2,7 @@
 
 How to run Optima locally.
 
+Live: **https://optima-project.vercel.app**
 
 ---
 
@@ -79,3 +80,4 @@ npm run build
 | `docs/SCHEMA.md` | markers.json / panels.json contracts |
 | `docs/DEFERRED.md` | Optional follow-ups and manual QA |
 | `DECISIONS.md` | Permanent product and tech decisions |
+| `PROGRESS.md` | Current status and open items |

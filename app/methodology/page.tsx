@@ -306,7 +306,7 @@ export default function MethodologyPage() {
             cognition.
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
-            A value can be inside the standard lab range and still sit outside an
+            A value can be inside the NHS range and still sit outside an
             optimum. That is expected. It is the difference between normal and
             goal-aligned. Neither figure is a clinical instruction.
           </p>

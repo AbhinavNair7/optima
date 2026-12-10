@@ -39,7 +39,7 @@ export const HOME_FAQ: FaqEntry[] = [
   {
     question: "Which lab panels can I enter?",
     answer:
-      "Any panel. Results from any lab, or work ordered through your own clinician, all read into the same view. Enter values in the units shown on your lab report. Unit conversion for HbA1c, glucose, LDL, creatinine, and bilirubin is handled automatically.",
+      "Any panel. Thriva, Medichecks, NHS, or work ordered through your own clinician all read into the same view. Enter values in the units shown on your lab report. Unit conversion for HbA1c, glucose, LDL, creatinine, and bilirubin is handled automatically.",
   },
   {
     question: "Is Optima free?",

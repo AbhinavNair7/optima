@@ -40,7 +40,7 @@ type Marker = {
     alternates: string[];  // e.g. ["mg/dL"]
   };
   clusters: Partial<Record<Cluster, ClusterEntry>>;
-  panels: string[];        // Preset panels this marker appears in, e.g. ["essentials", "extended-performance"]
+  panels: string[];        // Preset panels this marker appears in, e.g. ["thriva-active", "medichecks-ultimate"]
 };
 ```
 
@@ -69,7 +69,7 @@ type Marker = {
           "rationale": "ApoB tracks midlife vascular contribution to dementia."
         }
       },
-      "panels": ["essentials", "extended-performance"]
+      "panels": ["thriva-advanced", "medichecks-premium"]
     },
     {
       "id": "hba1c",
@@ -95,7 +95,7 @@ type Marker = {
           "rationale": "Glycation drives skin AGE accumulation."
         }
       },
-      "panels": ["essentials", "extended-performance", "routine-basic"]
+      "panels": ["thriva-active", "medichecks-ultimate", "nhs-routine"]
     },
     {
       "id": "ferritin",
@@ -129,7 +129,7 @@ type Marker = {
           "rationale": "Hair regrowth anchor."
         }
       },
-      "panels": ["essentials", "extended-performance", "routine-basic"]
+      "panels": ["thriva-active", "medichecks-ultimate", "nhs-routine"]
     }
   ]
 }
@@ -155,18 +155,18 @@ When converting source of truth to `markers.json`.
 {
   "panels": [
     {
-      "id": "essentials",
-      "name": "Essentials",
+      "id": "thriva-active",
+      "name": "Thriva Active",
       "markerIds": ["hba1c", "ferritin", "tsh", "vitamin-d", "..."]
     },
     {
-      "id": "extended-performance",
-      "name": "Extended performance",
+      "id": "medichecks-ultimate",
+      "name": "Medichecks Ultimate Performance",
       "markerIds": ["..."]
     },
     {
-      "id": "routine-basic",
-      "name": "Routine basic",
+      "id": "nhs-routine",
+      "name": "NHS routine",
       "markerIds": ["fbc", "u-and-e", "lft", "tsh", "hba1c", "..."]
     }
   ]

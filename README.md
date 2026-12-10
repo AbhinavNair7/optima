@@ -1,114 +1,111 @@
 # Optima
 
-**A goal-aware bloodwork interpretation engine.** Enter lab results once and see them scored against evidence-cited optimal ranges, rolled up into four outcomes: Live Longer, Move Freely, Think Sharper, Look Better. Save multiple tests and watch the trends.
+Bloodwork interpretation platform. Users manually enter blood test values and receive goal-specific scores across four clusters: Live Longer, Move Freely, Think Sharper, Look Better. Trends across multiple saved tests.
 
-**Live demo:** https://optima-project.vercel.app
+Information tool. Not a medical service.
 
-> Portfolio snapshot of a production-grade full-stack app. It is an information tool, not a medical service or device, and nothing in it is medical advice. Do not use it to make health decisions.
-
-![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178c6) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Tests](https://img.shields.io/badge/tests-39%20passing-brightgreen)
-
----
-
-## What makes it interesting
-
-**1. A deterministic, auditable scoring engine, deliberately with no LLM in the loop.**
-In a health context, a number has to be explainable and reproducible. Scoring is pure TypeScript functions over a curated dataset, so the same input always gives the same output, and every output traces back to a citation.
-
-- Two-sided markers score 100 inside the optimal band and decay linearly to 0 one range-width past each edge. One-sided markers decay past their bound.
-- Cluster score is a tier-weighted average (Essential 4, Supporting 2, Context 1) over entered markers only. Missing data lowers confidence instead of silently lowering the score.
-- A coverage model turns "how many of the important markers did you enter" into a confidence level shown to the user.
-- Multi-test trends reuse the same engine. There is no second scoring path to drift out of sync.
-
-**2. An evidence-first dataset.**
-35 markers, 93 per-cluster optima, each carrying a published citation, a plain-English rationale, an evidence-strength grade, and a flag where blood is a weak substrate and a non-blood predictor is more appropriate. The same marker can carry different optima per outcome (ferritin for endurance is not ferritin for cognition), which is the core product idea.
-
-**3. Honest unit handling and validation.**
-Conversions for HbA1c (mmol/mol and %), glucose, LDL, creatinine and bilirubin, with plausibility bounds, decimal-precision checks and daily limits enforced server-side.
-
-**4. Security and privacy as defaults, not afterthoughts.**
-- Postgres row-level security: users can only ever read or write their own tests and entries.
-- Edits go through a single-transaction RPC (`security invoker`) that re-checks ownership before replacing entries.
-- Strict response headers: CSP with an explicit origin allowlist, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`.
-- Email OTP auth (no passwords to leak), session refresh and route protection in Next.js 16 `proxy.ts`.
-- Session replay is masked on sensitive fields with `data-ph-mask`.
-- Dev-only login shortcut is gated on both `NODE_ENV` and an explicit env flag.
-
-**5. Built with an agent-driven workflow, with guardrails.**
-The product was built with AI coding agents (Claude Code and Cursor) working inside a written operating system for the repo:
-
-- [`CLAUDE.md`](CLAUDE.md) and [`AGENTS.md`](AGENTS.md) encode hard rules agents must follow. Examples: never invent a marker optimum, never use diagnostic language, only two verbatim disclaimers, banned libraries, a "verify before refactoring" protocol.
-- A single source of truth ([`docs/Bloodwork_Source_of_Truth.md`](docs/Bloodwork_Source_of_Truth.md)) constrains what the data layer may contain.
-- An append-only [decision log](DECISIONS.md) records why each architectural and product choice was made, so a fresh agent session can resume without replaying history.
-- Scoped Cursor rules in [`.cursor/rules`](.cursor/rules) split the engine, UI and project-core constraints.
-
-The "verify, don't trust" section in `CLAUDE.md` came from a real failure: a cleanup audit made several confident false claims (dead code that was used, "anti-patterns" that were the library's official API), so the repo now requires grep-level verification before any "dead code" deletion or "anti-pattern" fix.
+**Live:** https://optima-project.vercel.app  
+**Status:** v1 shipped + post-v1 expansion (trends, edit/delete, methodology, /clinics, security headers, analytics). See `PROGRESS.md`.
 
 ---
-
-## Architecture
-
-```mermaid
-flowchart LR
-    A[Entry form<br/>client] -->|server action| B[Validation<br/>bounds, precision, limits]
-    B --> D[(Postgres + RLS<br/>Supabase)]
-    D --> E[Loaders<br/>server components]
-    E --> F[Scoring engine<br/>score.ts + unit conversion]
-    E --> G[Trend engine<br/>trends.ts]
-    G --> F
-    F --> H[Cluster rings,<br/>range bars, drill-downs]
-    G --> I[Trend charts,<br/>sparklines]
-    J[(markers.json<br/>35 cited markers)] --> F
-```
-
-- **Server components by default.** Client components only where interactivity needs them. Data loads in async server components with no `useEffect` fetching.
-- **Server actions for every mutation**, with validation on the server regardless of what the client did.
-- **Engine and UI are separate.** `lib/engine` has no React and no I/O, which is why it is the part with the unit tests.
 
 ## Stack
 
-Next.js 16 (App Router) · TypeScript strict · Supabase (Postgres, email OTP, RLS) · Tailwind CSS v4 · shadcn/ui on Base UI · Recharts · Vitest · PostHog and Vercel Analytics
+- Next.js 16 (App Router, server components by default)
+- TypeScript strict mode
+- Supabase — Postgres + email OTP auth + row-level security
+- Tailwind CSS v4 + shadcn/ui (CSS-vars in `app/globals.css`; no `tailwind.config.ts`)
+- Vercel deploy, `@vercel/analytics` + `@vercel/speed-insights`
+- PostHog (`posthog-js`) for product analytics + session replay
+- Tally embeds for feedback (app header) and clinic inquiries (`/clinics`)
+- `sonner` toasts, `lucide-react` icons, `recharts` for trend charts, `react-day-picker`, `zod`, `date-fns`
+- `next.config.ts` ships strict security headers (CSP, X-Frame-Options DENY, X-Content-Type-Options, Referrer-Policy)
 
-## Project layout
+---
 
-```
-app/            Routes: landing, auth, dashboard, test entry, results, cluster drill-down, methodology, FAQ, legal
-components/     UI by feature: entry, results, landing, analytics, auth
-lib/engine/     Scoring + trend engine and unit tests
-lib/utils/      Unit conversion, input validation, tests
-lib/actions/    Server actions (auth, tests)
-data/           markers.json (cited dataset), panels.json (preset panels)
-supabase/       SQL migrations: schema, RLS, grants, RPC
-docs/           Source of truth, schema contracts, design system, run guide
-```
+## Local Development
 
-## Run it locally
+See `docs/RUN.md` for full setup. Quick start:
 
 ```bash
 npm install
-cp .env.example .env.local   # add your own Supabase URL and publishable key
 npm run dev
 ```
 
-Full setup, including applying the migrations, is in [`docs/RUN.md`](docs/RUN.md).
+Requires `.env.local` — see `.env.example` for the full list of variables.
 
 ```bash
-npm test         # 39 tests: scoring engine, trends, unit converters, validation
+npm test         # scoring engine + unit converters
 npm run lint
 npm run build
 ```
 
-## Docs
+---
+
+## Project Structure
+
+```
+/app
+  layout.tsx                 Root layout (PostHog, Vercel Analytics, Speed Insights)
+  page.tsx                   Public landing page
+  /privacy                   Privacy policy
+  /terms                     Terms of use
+  /methodology               Public methodology explainer
+  /clinics                   B2B partnership page + embedded Tally inquiry form
+  /(auth)/login              Email OTP continue flow
+  /(app)/dashboard           Dashboard (test list + cross-test trends)
+  /(app)/tests/new           Entry form
+  /(app)/tests/[id]          Results overview (ClusterRings)
+  /(app)/tests/[id]/edit     Edit a saved test
+  /(app)/tests/[id]/[cluster] Cluster drill-down
+  /dev/login                 Dev-only password sign-in (NODE_ENV + DEV_LOGIN_ENABLED)
+  /dev/playground            Component playground
+
+/components
+  /ui                        shadcn/ui components
+  /analytics                 PostHog provider + event helpers
+  /auth                      LoginForm
+  /entry                     Entry form components
+  /results                   Results, drill-down, trend charts, sparklines, range bars
+  /landing                   Landing sections, report scroll story, ForClinics teaser
+  /clinics                   Tally embed wrapper
+  site-header.tsx, site-footer.tsx, auth-aware-site-header.tsx,
+  app-breadcrumb.tsx, feedback-link.tsx, support-email-link.tsx
+
+/lib
+  /actions                   Server actions (email-otp, sign-out, tests)
+  /engine                    Scoring engine + trends + vitest tests
+  /landing                   Static demo data for landing visuals
+  /results                   Test loaders (test-data, all-tests-data)
+  /supabase                  Server/client/session helpers
+  /utils                     Unit converters, test-validation + tests
+  clusters.ts, contact.ts, disclaimers.ts, types.ts, utils.ts
+
+/data
+  markers.json               35 Tier-1 markers with optima, evidence, reference ranges
+  panels.json                Preset panels (Thriva, Medichecks, NHS)
+
+/supabase/migrations         SQL migrations (schema + RLS + RPCs)
+/docs                        Spec, design, source-of-truth, run guide
+/.cursor/rules               Cursor MDC rules
+
+proxy.ts                     Next.js 16 session proxy (replaces middleware)
+next.config.ts               Security headers (CSP)
+```
+
+---
+
+## Key Documents
 
 | File | Purpose |
 |------|---------|
-| [`docs/Bloodwork_Source_of_Truth.md`](docs/Bloodwork_Source_of_Truth.md) | Canonical marker taxonomy, tiers and optima |
-| [`docs/EVIDENCE-SOURCES.md`](docs/EVIDENCE-SOURCES.md) | Published sources behind cluster-specific optima |
-| [`docs/SCHEMA.md`](docs/SCHEMA.md) | Data contracts for `markers.json` and `panels.json` |
-| [`docs/DESIGN.md`](docs/DESIGN.md) | Design tokens and component specs |
-| [`DECISIONS.md`](DECISIONS.md) | Append-only decision log |
-
-## Notices
-
-- Ranges shown are descriptive associations from population-level evidence, not personalised clinical targets.
-- Source is shared for portfolio review. All rights reserved unless a license file says otherwise.
+| `CLAUDE.md` | Coding rules, stack, conventions |
+| `AGENTS.md` | Codex-compatible project brief |
+| `docs/V1-ARCHIVE.md` | v1 product spec, scoring, disclaimers |
+| `docs/Bloodwork_Source_of_Truth.md` | Canonical marker data and optima |
+| `docs/DESIGN.md` | Palette, typography, component specs |
+| `docs/SCHEMA.md` | markers.json / panels.json contracts |
+| `docs/RUN.md` | Local dev guide + env vars |
+| `docs/DEFERRED.md` | Optional follow-ups |
+| `PROGRESS.md` | Current status and open items |
+| `DECISIONS.md` | Decision log (append-only) |

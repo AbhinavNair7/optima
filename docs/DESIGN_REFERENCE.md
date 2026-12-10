@@ -6,7 +6,7 @@ Attach this at the start of any design or frontend session for full context.
 
 ## Aesthetic direction
 
-Clinical-trustworthy, not sterile. Calm white surfaces, tight typography, colour only where it carries meaning. Closer to a medical report than a wellness app.
+Clinical-trustworthy, not sterile. Calm white surfaces, tight typography, colour only where it carries meaning. Closer to a medical report than a wellness app. Reference: Function Health, Levels, Inside Tracker.
 
 **Typography**
 - Inter with feature settings `cv11 ss01 ss03`
@@ -110,7 +110,7 @@ Left-aligned, `max-w-2xl space-y-3`. Closing CTA is the only centered heading.
 - Reuses `.ring-draw` CSS animation + `CLUSTER_CONFIG` colour tokens for visual parity with the dashboard `RingGauge`.
 
 **Cluster colour usage on landing**
-- Cluster identity colours appear ONLY inside product visuals (`LandingClusterRings`, `ProductTour` marker dots, `HowItWorksVisual` step 3 ring).
+- Cluster identity colours appear ONLY inside product visuals (`LandingClusterRings`, `ProductTour` marker dots, the report story rings and goal pips).
 - Section chrome (cards, borders, eyebrow labels) stays neutral: `border-border`, `bg-card`, `text-muted-foreground`.
 - Accent gold (`--accent`) is reserved — no decorative use on the landing.
 
@@ -119,7 +119,7 @@ Left-aligned, `max-w-2xl space-y-3`. Closing CTA is the only centered heading.
 - `SiteFooter` is a 3-column grid (Brand+tagline / Product / Company) with a bottom bar carrying the disclaimer and copyright. Sits on `bg-[var(--surface-sunken)]/40`.
 
 **Demo data for landing visuals**
-- All landing demo data lives in [`lib/landing/demo-data.ts`](../lib/landing/demo-data.ts) — `LANDING_RINGS`, `LANDING_MARKERS`, `LANDING_TREND`. Do not hardcode demo data inside section components except for inline mini-visuals in `HowItWorksVisual` (which are intentionally synthetic and unlinked to source-of-truth optima — flagged in the file).
+- All landing demo data lives in [`lib/landing/demo-data.ts`](../lib/landing/demo-data.ts) — `LANDING_RINGS`, `LANDING_MARKERS`, `LANDING_TREND`. The report story uses [`lib/landing/story-data.ts`](../lib/landing/story-data.ts), scored by the real engine. Do not hardcode demo data inside section components.
 
 ---
 
